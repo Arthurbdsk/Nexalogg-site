@@ -5,12 +5,12 @@ import Image from 'next/image';
 import { useState } from 'react';
 import { cx } from '@/lib/utils';
 
-const TOTAL_PAGES = 12;
+const TOTAL_PAGES = 16;
 
 export function ProgramExampleSection() {
   const t = useCopy();
   const [page, setPage] = useState(1);
-  const image = `/images/programa-d90-2026-09/pagina-${String(page).padStart(2, '0')}.png`;
+  const image = `/images/programa-d90-v2/pagina-${String(page).padStart(2, '0')}.webp`;
 
   const changePage = (next: number) => {
     setPage(Math.min(TOTAL_PAGES, Math.max(1, next)));
@@ -52,6 +52,7 @@ export function ProgramExampleSection() {
               })}
               fill
               sizes="(max-width: 1320px) 100vw, 1320px"
+              quality={90}
               loading="lazy"
               draggable={false}
               className="object-contain"
@@ -88,7 +89,7 @@ export function ProgramExampleSection() {
         </div>
 
         <ol
-          className="mt-5 grid grid-cols-6 gap-2 lg:grid-cols-12"
+          className="mt-5 grid grid-cols-6 gap-2 sm:grid-cols-8"
           aria-label={t('Selecionar página do exemplo')}
         >
           {Array.from({ length: TOTAL_PAGES }, (_, index) => index + 1).map((item) => (
