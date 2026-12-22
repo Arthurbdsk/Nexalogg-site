@@ -7796,5 +7796,905 @@
       "href": "/metodologia",
       "label": "Conhecer o Programa D90"
     }
+  },
+  {
+    "slug": "backup-recuperacao-operacao-logistica",
+    "title": "Backup na logística: teste a recuperação antes de precisar dela",
+    "description": "Defina prioridades de recuperação, perda de dados tolerável e testes de restauração para os sistemas que sustentam a operação logística.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "O sistema de transporte ficou indisponível e existe uma cópia dos dados. Ainda falta saber se ela pode ser restaurada, quanto tempo isso exige e quais registros ficarão de fora. Ter um arquivo de backup não demonstra que a operação conseguirá retomar o serviço.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "NIST: Cybersecurity Basics",
+        "url": "https://www.nist.gov/itl/smallbusinesscyber/cybersecurity-basics"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Liste os processos que dependem de informação digital: programação, expedição, comprovação de entrega, cobrança e pagamentos. Para cada um, defina quanto tempo pode ficar indisponível e qual perda de informação seria tolerável. Essas decisões pertencem ao negócio e orientam a solução técnica.",
+          "O NIST recomenda proteger e testar backups. Na aplicação, confirme quais dados, configurações e dependências precisam ser recuperados juntos. Uma cópia do banco sem acesso ao sistema, às integrações ou aos documentos pode ser insuficiente para retomar o atendimento."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a cópia é feita à meia-noite e a falha ocorre às 15 horas. A restauração pode deixar quinze horas de transações para reconstrução, dependendo das demais proteções. Identifique como recuperar pedidos, entregas e pagamentos desse intervalo sem criar duplicidades.",
+          "Execute testes em ambiente controlado com a equipe responsável. Registre tempo de restauração, integridade dos dados e funcionamento do processo completo. Não basta abrir uma tabela: confirme se um pedido pode seguir até sua conclusão com as informações necessárias."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Sistemas e documentos críticos identificados",
+          "Responsável pela restauração definido",
+          "Cópias protegidas contra alteração indevida",
+          "Teste de recuperação com evidências",
+          "Procedimento para reconciliar o intervalo perdido"
+        ]
+      }
+    ],
+    "related": [
+      "qualidade-dados-tms-financeiro",
+      "dados-mestres-cadastro-logistico"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "acessos-sistemas-financeiro-logistica",
+    "title": "Acessos ao TMS e ao financeiro: permita o necessário e revise as exceções",
+    "description": "Organize perfis, contas individuais e revisão de permissões no TMS e no financeiro. Preserve autoria e reduza acessos que não acompanham a função.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "Um colaborador muda de função e mantém acesso para alterar cadastros e liberar pagamentos. Outro utiliza uma conta compartilhada para resolver urgências. A operação continua funcionando, mas perde clareza sobre quem pode fazer o quê e quem realizou cada mudança.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "NIST: Small Business Quick-Start Guide",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Mapeie funções e ações sensíveis: alterar beneficiário, excluir registros, ajustar estoque, aprovar descontos e exportar dados. O perfil deve corresponder ao trabalho necessário. A conveniência de conceder acesso completo pode criar exposição muito maior do que a tarefa exige.",
+          "O guia do NIST organiza a gestão de riscos de segurança para empresas pequenas. Na prática operacional, use contas individuais, autenticação adequada e concessão de permissões com responsável. Preserve os registros necessários para reconstruir alterações relevantes."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma pessoa precisa consultar títulos para atender clientes, mas recebe também permissão de baixa manual. A consulta não exige esse poder adicional. Separar as ações permite apoiar o atendimento sem ampliar desnecessariamente a capacidade de alterar o financeiro.",
+          "Inclua admissão, mudança de função, férias e desligamento no fluxo de revisão. Acessos temporários devem ter prazo e finalidade. Quando um fornecedor presta suporte, defina escopo e acompanhe a intervenção conforme a política da empresa, evitando credenciais compartilhadas sem rastreio."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Matriz de perfis por função",
+          "Autorização para ações sensíveis",
+          "Revisão após mudanças de responsabilidade",
+          "Prazo para acessos temporários",
+          "Histórico de alterações preservado"
+        ]
+      }
+    ],
+    "related": [
+      "segregacao-funcoes-financeiro-logistica",
+      "fraude-fornecedor-alteracao-dados-bancarios"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "escolher-erp-transportadora-requisitos",
+    "title": "Como escolher um ERP para a transportadora: teste processos antes da proposta",
+    "description": "Compare ERPs por requisitos, integração, custo total e demonstração de cenários reais. Evite escolher apenas pela apresentação comercial.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "A demonstração do sistema funciona bem, mas usa um pedido simples e um cliente sem exceções. A operação real tem cancelamentos, divergências, parcelas e integrações. A seleção precisa verificar esses casos antes de transformar a apresentação em um compromisso de implantação.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "BDC: seleção de ERP",
+        "url": "https://www.bdc.ca/en/articles-tools/technology/invest-technology/what-erp-how-choose-best"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Escreva os problemas atuais e os resultados esperados. Requisitos devem descrever uma ação verificável, como conciliar um recebimento parcial com o título correspondente. Separe necessidade obrigatória, melhoria desejável e particularidade que pode ser resolvida por mudança de processo.",
+          "O BDC recomenda definir necessidades e comparar fornecedores e custos. Para a transportadora, prepare cenários que atravessem comercial, operação e financeiro. A proposta deve informar o que é padrão, o que exige configuração e o que depende de desenvolvimento adicional."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma licença de R$ 4 mil mensais custa menos que outra de R$ 5 mil. Entretanto, a primeira exige R$ 80 mil adicionais de integração e migração. Compare o fluxo completo no mesmo horizonte, incluindo suporte, treinamento e custos de transição.",
+          "Peça demonstração com dados de teste e critérios de aceite definidos. Confira cancelamento, correção e recuperação de falha, não apenas o caminho ideal. Envolva quem executará o trabalho e registre as limitações encontradas para que a decisão não dependa da memória da reunião."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Requisitos classificados por prioridade",
+          "Cenários de teste com resultado esperado",
+          "Integrações e migração incluídas",
+          "Custo completo no mesmo horizonte",
+          "Responsáveis por implantação e aceite"
+        ]
+      }
+    ],
+    "related": [
+      "qualidade-dados-tms-financeiro",
+      "dados-mestres-cadastro-logistico"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "implantacao-wms-virada-estoque",
+    "title": "Implantação de WMS: prepare saldo, endereço e virada operacional",
+    "description": "Planeje a entrada de um WMS com cadastro, inventário, testes de exceção e reconciliação. Defina critérios para liberar a operação e retomar em caso de falha.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "O WMS está configurado, mas o saldo inicial não corresponde aos endereços e parte das etiquetas ainda usa o padrão antigo. A virada pode transformar diferenças conhecidas em bloqueio de recebimento e separação. Preparar a base é tão importante quanto instalar o sistema.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "ASCM: sistemas e operação de armazéns",
+        "url": "https://jobs.ascm.org/career-resources/find-the-job-1/warehouse-operations-careers-2026-49"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Defina a identificação de item, lote, unidade, posição e status. Verifique se o cadastro representa o que existe no armazém. Mercadoria bloqueada, reserva e saldo disponível precisam de tratamento explícito, para que a carga inicial não transforme toda quantidade em estoque livre.",
+          "A ASCM descreve o WMS como base de locais, tarefas e histórico de transações. Na implantação, essa lógica exige testar como cada movimentação altera o registro. Uma tela funcionando não comprova que o fluxo entre recebimento, armazenagem e expedição está correto."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, o inventário identifica 1.000 unidades, mas 120 estão reservadas e 80 bloqueadas. Carregar 1.000 como disponíveis permite prometer 200 unidades que não podem ser usadas livremente. A conciliação deve preservar quantidade, endereço e condição.",
+          "Teste recebimento parcial, falta na separação, cancelamento e ajuste autorizado. Planeje o corte de movimentações, a reconciliação e o momento de liberação. Uma alternativa de retomada precisa considerar o que ocorreu durante a virada para não perder nem duplicar transações."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Cadastro e conversões validados",
+          "Saldo por endereço e condição conferido",
+          "Etiquetas e equipamentos testados",
+          "Exceções com responsável",
+          "Critérios de liberação e retomada definidos"
+        ]
+      }
+    ],
+    "related": [
+      "acuracidade-estoque-inventario-ciclico",
+      "sscc-etiqueta-logistica-paletes"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "telemetria-frota-dados-acao",
+    "title": "Telemetria da frota: transforme alertas em ações verificáveis",
+    "description": "Use telemetria com contexto de rota, carga e veículo. Defina responsáveis pelos alertas e confira o efeito sobre consumo, disponibilidade e serviço.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "O painel emite alertas todos os dias, mas ninguém sabe quais foram tratados ou se o consumo mudou. A telemetria produz informação; o resultado depende de uma rotina de investigação e ação. Sem contexto, um ranking pode apenas comparar operações diferentes.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "EPA SmartWay: recursos para transportadores",
+        "url": "https://www.epa.gov/smartway/smartway-truck-carrier-partner-resources"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Escolha uma pergunta operacional, como marcha lenta excessiva ou consumo fora do perfil. Valide sinal, frequência e cobertura dos dados. Compare veículos e rotas compatíveis, considerando carga, relevo, trânsito e condição de manutenção antes de atribuir toda diferença à condução.",
+          "Os recursos do SmartWay conectam gestão da frota e eficiência de combustível. Para aplicar essa referência, transforme o alerta em uma hipótese verificável. O evento precisa indicar onde investigar, sem ser tratado automaticamente como prova da causa ou da responsabilidade."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, dois veículos percorrem mil quilômetros e consomem 350 e 400 litros. A diferença é 50 litros, mas o segundo pode ter transportado outra carga ou passado mais tempo em congestionamento. A comparação exige uma base equivalente e conferência do abastecimento.",
+          "Defina quem analisa o alerta, em quanto tempo e qual evidência encerra o caso. A ação pode envolver manutenção, programação ou orientação ao motorista. Acompanhe o resultado em condições comparáveis e não incentive comportamentos que comprometam segurança para melhorar um número."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Dados e sensores conferidos",
+          "Comparação por perfil operacional",
+          "Hipótese e ação registradas",
+          "Responsável pelo tratamento",
+          "Verificação do resultado após a mudança"
+        ]
+      }
+    ],
+    "related": [
+      "diesel-custo-frete-transportadora",
+      "manutencao-preventiva-custo-parada-frota"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "emissoes-transporte-dados-inventario",
+    "title": "Emissões no transporte: organize os dados antes de divulgar um número",
+    "description": "Prepare a medição de emissões com fronteira, combustível, distância e critérios de alocação. Diferencie emissão total e intensidade por serviço.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "Um cliente pede as emissões do transporte e a empresa encontra quilômetros, litros e valores de frete em bases diferentes. Antes de escolher um fator, é necessário definir o serviço e a fronteira da conta. Um número sem método não permite comparação nem revisão.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "GHG Protocol: orientações de cálculo do escopo 3",
+        "url": "https://ghgprotocol.org/scope-3-calculation-guidance-2"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Descreva empresa, período, atividades e fontes de dados. Diferencie frota própria, transporte contratado e energia utilizada conforme o enquadramento aplicável ao inventário. O mesmo movimento pode ocupar categorias diferentes para empresas distintas, dependendo do controle e da contratação.",
+          "O GHG Protocol apresenta métodos e fronteiras para transporte na cadeia de valor. A aplicação deve registrar método, fatores e versão utilizados. Não transfira automaticamente uma classificação de escopo do cliente para a transportadora sem avaliar a posição de cada organização."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, as emissões totais caem 5% enquanto o trabalho transportado cai 20%. A intensidade por unidade de trabalho pode piorar, apesar da redução absoluta. Mostre ambos os indicadores quando forem pertinentes e mantenha o denominador coerente com o serviço.",
+          "Defina como distribuir consumo entre cargas e como tratar trechos vazios, transbordos e dados ausentes. Documente estimativas separadamente das medições. A apuração deve permitir reproduzir o cálculo, sem apresentar aproximações como se fossem medições exatas de cada entrega."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Fronteira e período definidos",
+          "Origem dos dados registrada",
+          "Fatores e versões identificados",
+          "Critério de alocação documentado",
+          "Total e intensidade interpretados juntos"
+        ]
+      }
+    ],
+    "related": [
+      "frete-vazio-ociosidade-frota",
+      "ocupacao-cubagem-peso-frota"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "conducao-eficiente-consumo-frota",
+    "title": "Condução eficiente: avalie consumo sem comparar rotas incompatíveis",
+    "description": "Planeje orientação de condução com dados de consumo, perfil de rota e segurança. Teste o resultado sem prometer um percentual universal de economia.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "Um motorista apresenta consumo maior e recebe uma cobrança, embora faça a rota mais carregada e com mais paradas. A comparação sem contexto pode direcionar a ação para a pessoa errada. Melhorar condução exige dados confiáveis, orientação e uma avaliação que preserve a segurança.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "EPA SmartWay: recursos e formação de motoristas",
+        "url": "https://www.epa.gov/smartway/smartway-truck-carrier-partner-resources"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Separe fatores de veículo, carga, rota e operação. Confira abastecimentos e distância antes de avaliar desempenho. Consumo calculado com tanque em níveis diferentes pode distorcer uma viagem isolada. Use um período e uma regra que reduzam esse efeito e permitam interpretação.",
+          "O SmartWay disponibiliza recursos de treinamento para eficiência de combustível. Na empresa, transforme a orientação em práticas adequadas ao veículo e ao serviço, com apoio dos responsáveis técnicos. Não copie metas externas sem verificar as condições em que foram medidas."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma rota de 1.000 quilômetros passa de 400 para 380 litros em períodos comparáveis. A redução observada é 20 litros, ou 5%. Antes de atribuir o efeito ao treinamento, confira carga, trânsito, manutenção e outras mudanças que ocorreram no mesmo intervalo.",
+          "Faça um piloto e observe consumo, ocorrências, prazo e percepção dos motoristas. O objetivo não é criar uma disputa que incentive atalhos. A equipe deve conseguir relatar restrições e compreender quais comportamentos são esperados dentro das condições técnicas e das regras de segurança."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Base de abastecimento consistente",
+          "Rotas e cargas comparáveis",
+          "Orientação adequada ao veículo",
+          "Segurança acompanhada junto ao consumo",
+          "Revisão após período de prática"
+        ]
+      }
+    ],
+    "related": [
+      "telemetria-frota-dados-acao",
+      "diesel-custo-frete-transportadora"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "frota-eletrica-diesel-custo-operacao",
+    "title": "Frota elétrica ou diesel: compare o serviço completo e a infraestrutura",
+    "description": "Compare alternativas de frota com percurso, carga, energia, infraestrutura e custo total. Use dados locais para avaliar a viabilidade operacional.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "O custo de energia por quilômetro parece menor, mas a proposta não inclui adequação elétrica nem tempo de recarga. Uma comparação entre tecnologias precisa representar o mesmo serviço. A decisão começa pelo perfil operacional e termina no fluxo completo de investimento e utilização.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "US Department of Energy: veículos elétricos para frotas",
+        "url": "https://afdc.energy.gov/vehicles/electric-fleets"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Levante percurso, carga, paradas, disponibilidade de energia e janela para recarga ou abastecimento. Valide as especificações com fornecedores e equipe técnica. Autonomia declarada e condição real de uso podem diferir; a reserva operacional precisa ser demonstrada no perfil previsto.",
+          "O AFDC apresenta aspectos de implantação de veículos elétricos em frotas. Use a estrutura de análise, mas substitua preços, tarifas e condições por dados locais. Incentivos, especificações e resultados de outro mercado não devem ser transportados automaticamente para a operação brasileira."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a alternativa elétrica poupa R$ 4 mil mensais em energia e manutenção, mas exige R$ 240 mil adicionais de investimento. O payback simples seria de sessenta meses se esse benefício líquido permanecesse constante. A análise completa deve incluir tempo, infraestrutura e demais fluxos.",
+          "Compare capacidade útil, disponibilidade, suporte, manutenção, seguro e valor residual com o mesmo horizonte. Inclua custo de energia efetivamente contratado e restrições da instalação. Uma solução economicamente promissora pode exigir um piloto antes de assumir toda a demanda."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Serviço equivalente entre alternativas",
+          "Infraestrutura e implantação incluídas",
+          "Dados locais de custo e utilização",
+          "Cenários de disponibilidade e energia",
+          "Teste operacional antes da expansão"
+        ]
+      }
+    ],
+    "related": [
+      "renovacao-frota-custo-total-propriedade",
+      "vpl-tir-investimento-logistico"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "embalagem-retornavel-custo-ciclo",
+    "title": "Embalagem retornável: calcule o ciclo completo, incluindo perdas e retorno",
+    "description": "Avalie embalagem retornável com número de usos, retorno, limpeza e extravio. Compare custo por ciclo e necessidade de capital para manter o fluxo.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "Uma embalagem reutilizável custa mais na compra e promete compensar ao longo dos ciclos. O retorno, porém, pode demorar e parte das unidades se perde. A viabilidade depende de quantas utilizações acontecem de fato e de como o circuito é mantido.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "EPA: gestão sustentável de materiais",
+        "url": "https://www.epa.gov/smm/sustainable-materials-management-basics"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Defina origem, destino, responsabilidade e prazo de devolução. Registre quem recebe a embalagem, como sua condição é conferida e onde fica o saldo. Sem controle do circuito, a empresa pode comprar novas unidades enquanto as antigas permanecem paradas em outro local.",
+          "A EPA propõe avaliar materiais ao longo do ciclo de vida. Na decisão operacional, inclua compra, movimentação, limpeza quando necessária, inspeção, reparo e destinação. A comparação econômica e a avaliação ambiental exigem fronteiras próprias e não devem ser confundidas."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma unidade custa R$ 120 e realiza vinte usos válidos. A parcela de aquisição é R$ 6 por uso, antes de retorno e manutenção. Se realiza apenas dez usos, essa parcela dobra. A vida efetiva deve ser acompanhada, e não apenas a durabilidade prometida.",
+          "Dimensione também a quantidade em circulação. Um retorno mais lento exige mais unidades para manter o mesmo volume diário. Isso afeta capital e espaço. Compare o circuito completo com a alternativa descartável, preservando requisitos de proteção, higiene e compatibilidade do produto."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Responsabilidade de devolução combinada",
+          "Identificação e saldo por parceiro",
+          "Tempo de retorno acompanhado",
+          "Perdas e reparos registrados",
+          "Custo por uso efetivamente realizado"
+        ]
+      }
+    ],
+    "related": [
+      "reentrega-devolucao-custo-logistica-reversa",
+      "avarias-carga-prevencao"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "contingencia-rede-logistica-interrupcao",
+    "title": "Contingência logística: transforme uma alternativa no mapa em um plano executável",
+    "description": "Prepare contingências para terminal, rota, fornecedor e sistema. Defina gatilhos, capacidade alternativa e comunicação antes da interrupção.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "Existe outra rota no mapa, mas o parceiro não tem veículo e o terminal alternativo não conhece o processo. Quando a interrupção chega, a alternativa ainda precisa ser negociada. Um plano de contingência deve confirmar recursos, decisões e condições antes do acionamento.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "Jean-Paul Rodrigue: redes de transporte e resiliência",
+        "url": "https://transportgeography.org/contents/chapter2/geography-of-transportation-networks/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Identifique dependências críticas e consequências de indisponibilidade por turno, dia ou período maior. Priorize o que afeta atendimento, integridade da carga e caixa. Nem toda operação precisa do mesmo nível de redundância; a escolha deve acompanhar o impacto e a capacidade de resposta.",
+          "A análise de redes apresentada por Rodrigue diferencia eficiência e resiliência. Na prática, um ponto de consolidação pode ser produtivo e concentrar exposição. Mapeie quais fluxos dependem dele e quais alternativas preservam serviço quando esse ponto fica indisponível."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, um terminal processa 60% das conexões da rede. Outro consegue absorver apenas um terço desse volume no mesmo intervalo. O plano precisa priorizar cargas e ajustar promessas; declarar que todo o fluxo será transferido não cria a capacidade que falta.",
+          "Defina gatilho, autoridade de decisão, comunicação e custo autorizado. Faça um exercício de mesa com operação, comercial e financeiro. Confirme contatos, acessos e sequência de ações, incluindo retorno à condição normal e reconciliação das movimentações realizadas durante a contingência."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Dependências críticas identificadas",
+          "Capacidade alternativa confirmada",
+          "Critérios de prioridade claros",
+          "Responsável pelo acionamento",
+          "Teste e revisão do plano"
+        ]
+      }
+    ],
+    "related": [
+      "rede-hub-spoke-transporte-fracionado",
+      "sla-contrato-logistico-indicadores"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "pareto-ocorrencias-logisticas-prioridade",
+    "title": "Pareto de ocorrências: priorize pelo impacto, além da frequência",
+    "description": "Monte um Pareto por quantidade, custo ou tempo e evite misturar medidas. Use a análise para selecionar problemas sem ignorar eventos críticos raros.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "A ocorrência mais frequente ocupa toda a reunião, enquanto um evento raro responde por grande parte das perdas. Priorizar exige escolher a medida certa. O Pareto ajuda a enxergar concentração, mas a conclusão depende da qualidade da classificação e da consequência de cada caso.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "ASQ: Pareto Chart",
+        "url": "https://asq.org/quality-resources/pareto"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Defina uma pergunta antes do gráfico: reduzir quantidade, custo, tempo ou reclamações? Use categorias mutuamente compreensíveis e uma regra de registro. Uma mesma ocorrência não deve aparecer em vários grupos sem que a sobreposição esteja explicitamente tratada.",
+          "A ASQ apresenta o Pareto como uma forma de ordenar categorias por importância. Na aplicação logística, não force uma relação fixa de 80% e 20%. O gráfico mostra a distribuição observada, que pode ter outra concentração e exigir uma combinação diferente de prioridades."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, cem falhas de etiqueta custam R$ 20 cada, totalizando R$ 2 mil. Cinco avarias custam R$ 1 mil cada, totalizando R$ 5 mil. Por frequência, etiqueta lidera; por custo, avaria lidera. Os dois recortes respondem a perguntas válidas e diferentes.",
+          "Após selecionar uma categoria, detalhe local, turno, processo e condição. O Pareto organiza onde investigar, mas não prova a causa. Eventos raros com risco elevado também precisam de tratamento, mesmo quando não aparecem entre as maiores barras de uma medida de frequência."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Medida e período definidos",
+          "Categorias consistentes",
+          "Sobreposição tratada",
+          "Impacto e criticidade considerados",
+          "Investigação após a priorização"
+        ]
+      }
+    ],
+    "related": [
+      "avarias-carga-prevencao",
+      "reentrega-devolucao-custo-logistica-reversa"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "cinco-porques-causa-raiz-logistica",
+    "title": "Cinco porquês na logística: investigue com evidências, sem procurar culpados",
+    "description": "Use os cinco porquês para investigar ocorrências com fatos e testes. Evite encerrar a análise em erro humano ou em uma sequência de suposições.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "A entrega atrasou e a análise termina em falta de atenção. A conclusão parece simples, mas não explica por que a falha foi possível nem como impedir sua repetição. Os cinco porquês ajudam quando cada resposta é investigada, em vez de apenas aceita pela equipe.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "Lean Enterprise Institute: The Five Whys",
+        "url": "https://www.lean.org/the-lean-post/articles/five-whys/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Descreva o problema com local, momento, condição e efeito observado. Separe fatos de hipóteses. Uma pergunta vaga produz respostas vagas, enquanto uma ocorrência delimitada permite verificar o caminho do pedido e comparar o que deveria acontecer com o que ocorreu.",
+          "O Lean Enterprise Institute alerta para investigações superficiais no uso dos cinco porquês. O número cinco não é uma obrigação mecânica. A profundidade deve ser suficiente para encontrar uma condição verificável sobre a qual a empresa consiga agir, considerando também causas em paralelo."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a carga perdeu o corte porque ficou aguardando documento. O documento dependia de um cadastro corrigido após a chegada. A investigação deve confirmar registros e responsabilidades: pode haver problema de entrada de dados, validação ou comunicação, e não apenas atraso da expedição.",
+          "Teste a hipótese com evidências e procure casos em que a mesma condição não gerou falha. Isso ajuda a evitar uma explicação conveniente, mas incompleta. A contramedida deve alterar a condição identificada e ter um indicador que permita observar se a ocorrência diminuiu."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Problema descrito com fatos",
+          "Hipóteses separadas das evidências",
+          "Fluxo observado no local",
+          "Causas alternativas examinadas",
+          "Contramedida e verificação definidas"
+        ]
+      }
+    ],
+    "related": [
+      "pareto-ocorrencias-logisticas-prioridade",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "pdca-a3-melhoria-logistica",
+    "title": "PDCA e A3: organize uma melhoria logística do problema à verificação",
+    "description": "Estruture um A3 com situação atual, causa, contramedida e resultado. Use o PDCA para testar mudanças antes de ampliar o padrão na operação.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "O plano tem várias ações concluídas, mas o atraso continua igual. Executar tarefas não comprova que o problema foi resolvido. Um processo de melhoria precisa ligar a causa à mudança e comparar o resultado com uma base conhecida, usando critérios definidos antes do teste.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "ASQ: ciclo PDCA",
+        "url": "https://asq.org/quality-resources/pdca-cycle"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Delimite o problema, a condição atual e o resultado desejado. Um A3 pode organizar essa narrativa em uma página, mas o espaço reduzido não substitui a investigação. Mostre os fatos que justificam a prioridade e a diferença que precisa ser eliminada.",
+          "A ASQ descreve o PDCA como planejar, executar, verificar e agir sobre o aprendizado. Na operação, use um teste limitado com condição de sucesso e critérios de interrupção. A mudança deve preservar segurança, integridade da carga e compromissos essenciais durante o experimento."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a fila média era de noventa minutos e caiu para sessenta após uma mudança de agendamento. Antes de concluir, compare volume, perfil e recursos dos períodos. A diferença observada pode ter outras explicações, que precisam ser examinadas antes da expansão.",
+          "Se o resultado se sustenta, atualize padrão, treinamento e acompanhamento. Se não funciona, registre o aprendizado e revise a hipótese. Um A3 útil mostra o raciocínio e a evidência, incluindo o que ainda não se sabe, em vez de apenas reunir tarefas com status verde."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Base atual e meta explícitas",
+          "Causa sustentada por evidência",
+          "Teste com responsável e prazo",
+          "Resultado comparado em condições conhecidas",
+          "Padrão atualizado após a verificação"
+        ]
+      }
+    ],
+    "related": [
+      "cinco-porques-causa-raiz-logistica",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "treinamento-operacional-matriz-competencias",
+    "title": "Treinamento operacional: comprove a competência antes de liberar a tarefa",
+    "description": "Organize treinamento por tarefa, prática acompanhada e critérios de liberação. Use uma matriz de competências para preparar substituições e picos.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "A pessoa participou da apresentação e assinou a lista, mas ainda depende do colega para executar uma ocorrência. Presença em treinamento e competência demonstrada são coisas diferentes. A liberação para trabalhar precisa considerar a tarefa real, suas exceções e os pontos críticos.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "Lean Enterprise Institute: Training Within Industry",
+        "url": "https://www.lean.org/lexicon-terms/training-within-industry-twi/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Divida o trabalho em tarefas observáveis e identifique o que pode comprometer segurança, qualidade ou informação. Defina quem está apto a ensinar e quais condições precisam ser demonstradas. A instrução deve explicar os passos e os motivos dos pontos importantes.",
+          "O Lean Enterprise Institute apresenta o TWI Job Instruction com demonstração, prática e acompanhamento. Na empresa, adapte essa estrutura ao trabalho e aos requisitos técnicos aplicáveis. Um roteiro não substitui habilitações ou autorizações exigidas para atividades específicas."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma pessoa separa pedidos comuns corretamente, mas não sabe tratar falta de estoque. Sua competência está validada apenas para parte do processo. A matriz pode distinguir execução acompanhada, autonomia no padrão e capacidade de tratar exceções autorizadas.",
+          "Planeje tempo para prática e supervisão, especialmente antes de um pico. O instrutor também consome capacidade enquanto acompanha. Acompanhe erros, dúvidas e necessidade de apoio após a liberação, revendo o padrão quando várias pessoas encontram a mesma dificuldade."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Tarefas e pontos críticos definidos",
+          "Instrutor preparado",
+          "Prática observada com critérios",
+          "Exceções e escalonamento conhecidos",
+          "Matriz revisada após mudanças"
+        ]
+      }
+    ],
+    "related": [
+      "sazonalidade-capacidade-pico-logistica",
+      "produtividade-armazem-picking"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "reuniao-diaria-gestao-excecoes-logistica",
+    "title": "Reunião diária da operação: decida sobre exceções sem repetir o painel",
+    "description": "Organize uma reunião curta com riscos de serviço, restrições e ações. Use indicadores para decidir e acompanhe pendências com responsável e prazo.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "intro": "A reunião começa com o volume de ontem, percorre várias telas e termina sem definir quem resolverá o pedido em risco. Um encontro diário deve coordenar a execução próxima. Os números servem para localizar decisões, e não para substituir a conversa por uma leitura do painel.",
+    "takeaway": "Defina critérios, teste a aplicação e acompanhe o efeito no serviço e no custo.",
+    "sources": [
+      {
+        "id": "referencia",
+        "name": "Lean Enterprise Institute: Leader Standard Work",
+        "url": "https://www.lean.org/the-lean-post/articles/what-is-leader-standard-work/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "base",
+        "title": "Defina a base da decisão",
+        "paragraphs": [
+          "Escolha poucos sinais que indiquem risco para o dia: pedidos próximos do corte, veículos indisponíveis, fila, falta de informação e ocorrências críticas. O fechamento histórico pode ser consultado antes. Durante a reunião, concentre a atenção no que exige intervenção entre áreas.",
+          "O Lean Enterprise Institute discute trabalho padronizado da liderança. Na aplicação, uma sequência conhecida ajuda a manter foco: situação, desvio, decisão e acompanhamento. O padrão deve apoiar a observação do trabalho e não criar uma cerimônia desconectada do que acontece na operação."
+        ],
+        "sourceIds": [
+          "referencia"
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Teste com o fluxo real",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, trinta pedidos correm risco porque falta confirmação de um veículo. A reunião deve identificar a alternativa, quem a confirma e até quando. Registrar apenas acompanhar transporte não esclarece a decisão nem permite verificar se o risco foi resolvido.",
+          "Separe a contenção imediata da investigação mais longa. Um problema recorrente pode exigir análise de causa fora do encontro, com responsável e retorno combinado. No dia seguinte, confira pendências anteriores antes de abrir novas, preservando o histórico das decisões e de seus resultados."
+        ]
+      },
+      {
+        "id": "verificacao",
+        "title": "Confira antes de ampliar",
+        "paragraphs": [],
+        "bullets": [
+          "Riscos do próximo intervalo visíveis",
+          "Decisão e autoridade identificadas",
+          "Responsável e prazo por ação",
+          "Escalonamento para restrições",
+          "Revisão das pendências anteriores"
+        ]
+      }
+    ],
+    "related": [
+      "plano-acao-90-dias-transportadora",
+      "pareto-ocorrencias-logisticas-prioridade"
+    ],
+    "cta": {
+      "title": "Transforme a análise em execução",
+      "text": "O Programa D90 conecta diagnóstico financeiro e operacional, prioridades e acompanhamento das ações na empresa.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
   }
 ]
