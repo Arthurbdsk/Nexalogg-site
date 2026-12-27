@@ -8696,5 +8696,1505 @@
       "href": "/metodologia",
       "label": "Conhecer o Programa D90"
     }
+  },
+  {
+    "slug": "auditoria-fatura-frete",
+    "title": "Auditoria de frete: confira a cobrança antes de pagar",
+    "description": "Uma fatura pode seguir a tabela correta e cobrar uma ocorrência que não aconteceu.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma fatura pode seguir a tabela correta e cobrar uma ocorrência que não aconteceu. A auditoria precisa confrontar o serviço executado com as condições contratadas, sem depender apenas do total apresentado pelo transportador.",
+    "takeaway": "Comece pelos tipos de divergência de maior impacto.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Concilie documento de transporte, tabela vigente, peso, cubagem e evidência dos adicionais. Preserve a versão da regra aplicada na data do serviço. Diferencie erro de cálculo, falta de evidência e divergência de interpretação contratual. Cada pendência exige uma resposta diferente."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, cem cobranças contêm dez adicionais de R$ 80 sem comprovação disponível. Os R$ 800 são valores a verificar, não economia confirmada. Registre contestação, resposta e crédito efetivamente recebido antes de apresentar o resultado da auditoria."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Comece pelos tipos de divergência de maior impacto. Defina quem valida a operação e quem negocia a correção. Acompanhe reincidência por origem e tempo para resolver pendências, evitando reter toda a fatura por uma diferença que pode ser tratada separadamente."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "custo-de-servir-cliente-transportadora",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "pedidos-entregues-nao-faturados",
+    "title": "Entregue e não faturado: encontre a receita parada na documentação",
+    "description": "O veículo concluiu o serviço, mas o faturamento não reconheceu a entrega. Sem uma fila própria, essas pendências ficam espalhadas em mensagens e relatórios.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O veículo concluiu o serviço, mas o faturamento não reconheceu a entrega. Sem uma fila própria, essas pendências ficam espalhadas em mensagens e relatórios. A empresa paga a execução e demora a transformar o trabalho em título a receber.",
+    "takeaway": "Organize a lista por idade, valor e prazo de cobrança.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Reconcilie serviços concluídos com documentos emitidos. Classifique os motivos: comprovante, aceite, cadastro, tabela ou divergência operacional. Uma entrega sem fatura não é automaticamente receita perdida, mas exige uma condição de resolução e um responsável identificado."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, R$ 200 mil de serviços estão pendentes e R$ 120 mil dependem de comprovante. Recuperar os documentos pode liberar faturamento, mas o recebimento ainda seguirá prazo e aceite do cliente. Não trate a liberação como entrada imediata de caixa."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Organize a lista por idade, valor e prazo de cobrança. Confira se a correção gerou documento válido e se ele chegou ao cliente. O fechamento deve mostrar entradas e saídas da fila, sem eliminar registros apenas porque a equipe começou a investigar."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "prazo-entrega-faturamento-recebimento",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "pagamentos-duplicados-prevencao",
+    "title": "Pagamento duplicado: bloqueie a repetição sem travar o financeiro",
+    "description": "O fornecedor envia a mesma cobrança por dois canais e a equipe registra duas obrigações.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O fornecedor envia a mesma cobrança por dois canais e a equipe registra duas obrigações. Quando os pagamentos são processados em lotes diferentes, o erro pode passar pela aprovação. A prevenção depende de identidade consistente e conferência de exceções.",
+    "takeaway": "Inclua registros cancelados e pagamentos já realizados na pesquisa.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina campos de comparação: fornecedor, documento, série quando pertinente, valor e vencimento. Nem toda coincidência representa duplicidade; parcelas legítimas podem ter valores iguais. A regra deve sinalizar investigação e preservar a possibilidade de justificar uma transação válida."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, duas entradas de R$ 7 mil compartilham documento e fornecedor, mas foram cadastradas com descrições distintas. Conferir apenas o texto não identifica o vínculo. Antes de pagar, reconstrua a obrigação e confirme se existe uma ou duas entregas contratadas."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Inclua registros cancelados e pagamentos já realizados na pesquisa. Se o erro ocorreu, acompanhe devolução ou compensação com evidência. Registre causa e ajuste o ponto de entrada, em vez de apenas corrigir o lançamento depois que o dinheiro saiu."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "conciliacao-bancaria-transportadora",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "saldo-minimo-caixa-operacional",
+    "title": "Saldo mínimo de caixa: dimensione a reserva pelo calendário da operação",
+    "description": "Um valor fixo na conta pode parecer uma reserva suficiente até a semana em que folha, combustível e terceiros vencem juntos.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Um valor fixo na conta pode parecer uma reserva suficiente até a semana em que folha, combustível e terceiros vencem juntos. O saldo mínimo deve considerar compromissos, incerteza e acesso efetivo aos recursos, não apenas uma porcentagem do faturamento.",
+    "takeaway": "Teste cenários e estabeleça gatilhos para antecipar decisão.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Monte o calendário de entradas e saídas e identifique o menor saldo projetado. Separe dinheiro livre de valores vinculados. Considere atraso de clientes e desembolsos indispensáveis, preservando as premissas que justificam a reserva proposta."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a semana começa com R$ 100 mil, recebe R$ 60 mil e paga R$ 140 mil. O saldo final é R$ 20 mil, mas a ordem das datas pode provocar falta antes do recebimento. A análise diária pode ser necessária nas semanas mais apertadas."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Teste cenários e estabeleça gatilhos para antecipar decisão. Crédito disponível pode ser uma alternativa, mas depende de custo, condições e confirmação. Revise a reserva quando a carteira, o prazo ou a estrutura de pagamentos mudar."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "projecao-caixa-13-semanas-transportadora",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "aging-fornecedores-vencimentos",
+    "title": "Aging de fornecedores: diferencie dívida vencida de pagamento programado",
+    "description": "Uma lista total de contas a pagar não revela o que já venceu, o que está contestado e o que pode ser negociado.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma lista total de contas a pagar não revela o que já venceu, o que está contestado e o que pode ser negociado. A leitura por idade organiza o problema e permite priorizar conversas antes de comprometer o abastecimento da operação.",
+    "takeaway": "Combine idade, criticidade e condição negociada na priorização.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Use data de vencimento, valor atualizado e situação da obrigação. Não altere a data original para esconder atraso. Renegociações devem preservar o histórico e apresentar a nova condição em separado, com responsável e documento de suporte."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, R$ 300 mil a pagar incluem R$ 50 mil vencidos e R$ 40 mil em contestação. Somar tudo como atraso distorce a situação. Excluir as contestações também é inadequado: elas continuam exigindo decisão e podem afetar o fornecimento."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Combine idade, criticidade e condição negociada na priorização. Um fornecedor pequeno pode sustentar um recurso essencial. Atualize a previsão de caixa com acordos confirmados e confira se os pagamentos realizados foram baixados sem duplicidade."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "prazo-fornecedores-caixa-transportadora",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "orcamento-manutencao-por-veiculo",
+    "title": "Orçamento de manutenção por veículo: separe rotina e eventos extraordinários",
+    "description": "A manutenção estoura o orçamento e a explicação é apenas frota envelhecida. Para agir, a empresa precisa localizar veículo, natureza e condição da intervenção.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A manutenção estoura o orçamento e a explicação é apenas frota envelhecida. Para agir, a empresa precisa localizar veículo, natureza e condição da intervenção. Uma conta agregada pode misturar revisões previstas, corretivas e recuperação de problemas antigos.",
+    "takeaway": "Acompanhe manutenção, parada e disponibilidade conjuntamente.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Organize plano, quilometragem e histórico por ativo. Diferencie despesa recorrente de intervenção excepcional conforme os critérios técnicos e contábeis pertinentes. O orçamento deve refletir utilização prevista, sem distribuir o mesmo valor para veículos de perfis incompatíveis."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, R$ 30 mil previstos viram R$ 45 mil realizados. Uma intervenção extraordinária de R$ 12 mil explica parte do desvio, mas ainda restam R$ 3 mil para investigar. Separar o evento não elimina a necessidade de entender sua causa e seu desembolso."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Acompanhe manutenção, parada e disponibilidade conjuntamente. Adiar uma intervenção pode melhorar a despesa do mês e aumentar o risco posterior. Revise o plano com a equipe técnica e preserve os requisitos de segurança como condição da decisão."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "manutencao-preventiva-custo-parada-frota",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "custo-hora-veiculo-disponivel",
+    "title": "Custo por hora disponível: enxergue a capacidade parada do veículo",
+    "description": "O custo por quilômetro pode parecer controlado enquanto o veículo permanece muito tempo sem produzir.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O custo por quilômetro pode parecer controlado enquanto o veículo permanece muito tempo sem produzir. A leitura por hora disponível ajuda a entender o uso do recurso, principalmente em contratos dedicados e operações com espera relevante.",
+    "takeaway": "Use o dado para examinar agenda, dedicação e compartilhamento.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina o calendário considerado e separe indisponibilidade técnica, reserva e tempo ocioso. Disponibilidade não equivale a produção. O indicador precisa indicar qual capacidade estava apta a operar e como foi efetivamente utilizada."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma estrutura mensal custa R$ 24 mil e oferece 240 horas disponíveis: R$ 100 por hora. Se apenas 160 horas são utilizadas, a relação com a hora usada passa a R$ 150. São leituras distintas, sem mudança automática na despesa total."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Use o dado para examinar agenda, dedicação e compartilhamento. Antes de aceitar um serviço extra, confira compatibilidade de horário e custo incremental. A tarifa não deve ser definida por um único quociente, sem considerar serviço, mercado e contribuição."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "frete-vazio-ociosidade-frota",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "compras-emergenciais-custo-total",
+    "title": "Compras emergenciais: calcule o custo da urgência e investigue a origem",
+    "description": "O item comprado às pressas custa mais, mas o impacto não termina no preço. Frete extraordinário, interrupção e retrabalho também podem fazer parte da ocorrência.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O item comprado às pressas custa mais, mas o impacto não termina no preço. Frete extraordinário, interrupção e retrabalho também podem fazer parte da ocorrência. Sem classificação, a urgência vira uma rotina distribuída entre várias contas.",
+    "takeaway": "Crie uma revisão periódica das urgências repetidas.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Registre motivo, item, solicitante, prazo necessário e alternativa descartada. Diferencie demanda inesperada de falha de planejamento, saldo incorreto e atraso do fornecedor. A solução depende da origem, e não apenas de negociar melhor a próxima compra."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, um item custa R$ 800 na compra regular e R$ 950 na urgência, com R$ 120 de transporte adicional. O sobrecusto identificado é R$ 270, antes de outros efeitos. Compare condições equivalentes e não atribua toda diferença ao fornecedor."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Crie uma revisão periódica das urgências repetidas. Defina ação sobre parâmetro, cadastro ou processo e confira a reincidência. Reduzir o número de pedidos emergenciais sem medir faltas pode esconder uma piora na disponibilidade."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "lead-time-fornecedor-prazo-real",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "homologacao-fornecedor-logistico",
+    "title": "Homologação de fornecedor logístico: valide capacidade além do cadastro",
+    "description": "Um fornecedor tem documentação completa, mas não consegue atender a janela ou trocar um recurso indisponível.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Um fornecedor tem documentação completa, mas não consegue atender a janela ou trocar um recurso indisponível. A homologação deve examinar requisitos e capacidade real, de acordo com o serviço e os riscos envolvidos. Cadastro aprovado não comprova execução.",
+    "takeaway": "Use teste controlado e critérios de aceite quando necessário.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina requisitos técnicos, comerciais e documentais com os responsáveis competentes. Peça evidências de recursos, cobertura, comunicação e contingência. Evite solicitar documentos sem finalidade ou copiar exigências que não correspondem ao escopo contratado."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a demanda exige dez atendimentos simultâneos e o parceiro demonstra capacidade para seis. A diferença precisa de solução confirmada antes da contratação. Uma promessa de reforço futuro não equivale a recurso disponível no início da operação."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Use teste controlado e critérios de aceite quando necessário. Registre limitações e condições de aprovação. Depois da entrada, acompanhe desempenho e revise a homologação quando houver mudança relevante de escopo, recurso ou risco."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "terceiros-agregados-gestao-desempenho",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "cotacao-servicos-logisticos-comparavel",
+    "title": "Cotação logística: compare propostas com o mesmo escopo",
+    "description": "A proposta mais barata pode excluir atividades que outra já incluiu. Sem uma base comum, a comparação premia omissões e produz custos depois da contratação.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A proposta mais barata pode excluir atividades que outra já incluiu. Sem uma base comum, a comparação premia omissões e produz custos depois da contratação. A cotação deve tornar explícitos serviço, capacidade e condições de atendimento.",
+    "takeaway": "Confronte a proposta com cenários de volume e pico.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Prepare um memorial com volumes, perfil, horários, locais e exceções relevantes. Peça que o fornecedor identifique inclusões, exclusões e premissas. Separe valores recorrentes de implantação e cobranças condicionais para evitar uma soma sem significado."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma proposta de R$ 20 mil exclui R$ 4 mil de recursos necessários, enquanto outra de R$ 23 mil os inclui. O total comparável é R$ 24 mil contra R$ 23 mil, antes de avaliar qualidade, prazo e demais condições."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Confronte a proposta com cenários de volume e pico. Esclareça pontos ambíguos antes de escolher. A aprovação deve registrar o escopo final, os critérios avaliados e as responsabilidades, para permitir a conferência posterior da execução e da cobrança."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "sla-contrato-logistico-indicadores",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "inventario-transicao-operador-logistico",
+    "title": "Troca de operador logístico: proteja o saldo na passagem de responsabilidade",
+    "description": "A transição de operador pode concentrar movimentação, inventário e mudança de sistema no mesmo período.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A transição de operador pode concentrar movimentação, inventário e mudança de sistema no mesmo período. Se a responsabilidade não estiver delimitada, uma divergência descoberta depois será difícil de reconstruir. O corte precisa ser planejado por evento e por saldo.",
+    "takeaway": "Faça reconciliação das movimentações entre contagem e abertura.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina momento de contagem, movimentações permitidas, condição do estoque e critérios de aceite. Separe material bloqueado, reservado e em trânsito. A passagem deve preservar lote, endereço e evidência conforme o tipo de produto e serviço."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a contagem identifica dez mil unidades e duzentas saem antes da carga no novo sistema. Se o corte não registra a saída, o novo saldo começa duzentas unidades acima do físico. A diferença nasce na transição, mesmo com a contagem correta."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Faça reconciliação das movimentações entre contagem e abertura. Registre divergências pendentes com responsável e prazo, sem forçar um aceite sem evidência. Valide os primeiros recebimentos e expedições antes de ampliar o volume da nova operação."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "acuracidade-estoque-inventario-ciclico",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "estoque-sem-movimento-obsoleto",
+    "title": "Estoque sem movimento: diferencie reserva necessária de obsolescência",
+    "description": "Uma lista de itens parados pode conter material obsoleto e peças que protegem um equipamento crítico.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma lista de itens parados pode conter material obsoleto e peças que protegem um equipamento crítico. A idade é um sinal para investigar, não uma autorização automática para descartar. O objetivo é liberar capital sem criar uma falta evitável.",
+    "takeaway": "Classifique alternativas: manter, realocar, devolver quando possível ou destinar conforme requisitos aplicáveis.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina último consumo, demanda futura, compatibilidade e condição física. Confirme se o item permanece utilizável e se existe substituto. Envolva operação, manutenção e responsáveis técnicos antes de alterar a política ou propor destinação."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, R$ 80 mil sem consumo incluem R$ 30 mil associados a equipamentos já retirados e R$ 50 mil de reserva ainda necessária. A separação muda a ação. O valor contábil não representa automaticamente o dinheiro que será recuperado em venda."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Classifique alternativas: manter, realocar, devolver quando possível ou destinar conforme requisitos aplicáveis. Registre autorização e efeito financeiro. Depois, revise a causa da compra para evitar que novos itens entrem no mesmo ciclo de excesso."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "estoque-pecas-manutencao-capital",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "capacidade-armazenagem-posicoes-utilizaveis",
+    "title": "Capacidade de armazenagem: conte posições utilizáveis, não apenas endereços",
+    "description": "O cadastro mostra vagas, mas o armazém não consegue receber a carga. Dimensão, peso, bloqueio e acessibilidade podem impedir o uso de posições aparentemente livres.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O cadastro mostra vagas, mas o armazém não consegue receber a carga. Dimensão, peso, bloqueio e acessibilidade podem impedir o uso de posições aparentemente livres. A capacidade deve representar o perfil real do estoque e das movimentações.",
+    "takeaway": "Acompanhe ocupação junto com movimentação e acesso.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Separe posições nominais, aptas, ocupadas, bloqueadas e reservadas. Valide restrições técnicas da instalação com os responsáveis. A taxa de ocupação precisa de um denominador coerente e não deve transformar espaço inseguro em capacidade disponível."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, mil posições cadastradas incluem cem bloqueadas. Com 810 ocupadas, a ocupação sobre posições aptas é 90%, e não 81%. O número muda porque a base utilizada mudou; a operação continua precisando explicar quais posições podem ser liberadas."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Acompanhe ocupação junto com movimentação e acesso. Espaço vazio em uma categoria pode não atender ao produto que chega. Planeje redistribuição e capacidade adicional pelo mix previsto, incluindo áreas de apoio e circulação necessárias."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "slotting-enderecamento-armazem",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "ondas-picking-horario-corte",
+    "title": "Ondas de picking: organize a separação pelo embarque que precisa sair",
+    "description": "Liberar todos os pedidos ao mesmo tempo pode congestionar corredores e expedição. Ondas de picking ajudam quando conectam prioridade, capacidade e horário de embarque.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Liberar todos os pedidos ao mesmo tempo pode congestionar corredores e expedição. Ondas de picking ajudam quando conectam prioridade, capacidade e horário de embarque. O agrupamento deve reduzir conflito sem deixar pedidos urgentes esperando um lote maior.",
+    "takeaway": "Teste ondas menores e acompanhe tempo total, atraso e trabalho em processo.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina critério de formação por rota, corte ou perfil de separação. Confira capacidade de picking, conferência e staging. Uma onda que cabe na primeira etapa pode criar fila na embalagem e impedir a saída no horário previsto."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, duas mil linhas precisam sair em quatro horas, mas a conferência processa apenas trezentas por hora. A restrição permite 1.200 linhas nesse intervalo. Aumentar a liberação de picking não cria a capacidade que falta no fechamento."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Teste ondas menores e acompanhe tempo total, atraso e trabalho em processo. Preserve um fluxo de exceção para pedidos críticos com autorização clara. Revise a regra quando o mix ou a frequência de embarque mudar."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "produtividade-armazem-picking",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "putaway-armazenagem-direcionada",
+    "title": "Putaway: escolha o endereço de entrada pensando na próxima movimentação",
+    "description": "Guardar a carga no primeiro espaço livre pode acelerar o recebimento e encarecer todo o restante do fluxo.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Guardar a carga no primeiro espaço livre pode acelerar o recebimento e encarecer todo o restante do fluxo. O putaway precisa equilibrar acesso, reposição e compatibilidade, preservando a correspondência entre endereço físico e registro.",
+    "takeaway": "Acompanhe deslocamento, realocação, busca e erro de endereço.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina critérios por produto, lote, dimensão e frequência de uso. A posição indicada deve ser tecnicamente adequada e estar realmente disponível. Confirme a movimentação no momento em que ela ocorre, evitando que o sistema mostre a mercadoria em outro lugar."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, uma decisão economiza cinco minutos na entrada e provoca três reposições adicionais de quatro minutos. O ganho local vira sete minutos a mais no conjunto. A comparação precisa considerar as etapas afetadas e as condições de operação."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Acompanhe deslocamento, realocação, busca e erro de endereço. Investigue recusas frequentes da posição sugerida: podem indicar cadastro errado, bloqueio não registrado ou regra inadequada. Ajuste a origem antes de cobrar adesão a uma indicação inviável."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "slotting-enderecamento-armazem",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "gestao-patio-carretas-status",
+    "title": "Gestão de pátio: saiba qual veículo está pronto para a próxima etapa",
+    "description": "Uma carreta aparece no pátio, mas a equipe não sabe se está liberada, carregada ou aguardando documento. A localização física não substitui o status operacional.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma carreta aparece no pátio, mas a equipe não sabe se está liberada, carregada ou aguardando documento. A localização física não substitui o status operacional. Sem informação comum, manobras e chamadas se tornam uma busca repetida.",
+    "takeaway": "Meça permanência por motivo, manobras sem necessidade e perdas de janela.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina identificador, localização, condição e próximo compromisso. Registre chegada, chamada, movimentação e saída conforme o fluxo. A informação precisa distinguir veículo disponível de veículo apenas presente e preservar responsabilidade sobre cada atualização."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, vinte carretas estão no local, mas oito aguardam liberação e quatro estão reservadas. Tratar vinte como disponíveis superestima o recurso que pode atender uma nova demanda. O planejamento deve trabalhar com a condição efetiva."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Meça permanência por motivo, manobras sem necessidade e perdas de janela. A prioridade deve considerar segurança e requisitos da operação. Comece com um mapa e registros consistentes antes de decidir se um sistema especializado é necessário."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "agendamento-docas-capacidade-janela",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "triagem-ocorrencias-atendimento-logistico",
+    "title": "Triagem de ocorrências: resolva o que impede a entrega primeiro",
+    "description": "A fila do atendimento mistura dúvidas, avarias e pedidos que perderão a janela em poucas horas. Tratar tudo por ordem de chegada pode deixar uma exceção crítica sem decisão.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A fila do atendimento mistura dúvidas, avarias e pedidos que perderão a janela em poucas horas. Tratar tudo por ordem de chegada pode deixar uma exceção crítica sem decisão. A triagem deve considerar impacto, urgência e responsabilidade.",
+    "takeaway": "Separe contenção e solução definitiva.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina categorias reconhecíveis e informações mínimas para encaminhar o caso. Diferencie prioridade de complexidade. Uma ocorrência fácil pode ser urgente, enquanto outra exige investigação longa sem impedir o serviço imediato. Preserve o histórico das mudanças de classificação."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, quinze dúvidas de status convivem com dois pedidos bloqueados por endereço. Responder às dúvidas primeiro reduz a fila, mas pode permitir duas entregas perdidas. A prioridade deve refletir a consequência de esperar, sem abandonar os demais compromissos."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Separe contenção e solução definitiva. Registre dono, próxima ação e prazo de retorno. Acompanhe reabertura e tempo para resolver, evitando encerrar o chamado apenas porque uma mensagem foi enviada ao responsável."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "pedido-perfeito-logistica-indicador",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "devolucao-comercial-operacional-causas",
+    "title": "Devolução comercial ou operacional: classifique a causa antes de cobrar a conta",
+    "description": "Uma devolução pode resultar de pedido incorreto, recusa comercial, atraso ou avaria. Agrupar tudo como falha do transporte distorce a decisão.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma devolução pode resultar de pedido incorreto, recusa comercial, atraso ou avaria. Agrupar tudo como falha do transporte distorce a decisão. A classificação deve preservar o motivo observado e a responsabilidade confirmada pela investigação.",
+    "takeaway": "Relacione transporte reverso, triagem e retrabalho ao caso.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Registre pedido, entrega, condição e evidência da recusa. Separe motivo informado de causa apurada. A equipe deve poder atualizar a conclusão sem perder a informação original, permitindo entender como a decisão foi construída."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, cinquenta devoluções incluem vinte por pedido cancelado, quinze por avaria e quinze ainda sem apuração. Atribuir as cinquenta à operação cria uma leitura falsa. As pendências precisam continuar visíveis até haver evidência suficiente."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Relacione transporte reverso, triagem e retrabalho ao caso. As regras de cobrança dependem dos acordos e requisitos aplicáveis. Use a classificação para reduzir reincidência na origem, sem transformar o indicador em disputa para transferir custos entre áreas."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "reentrega-devolucao-custo-logistica-reversa",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "comprovante-entrega-digital-qualidade",
+    "title": "Comprovante de entrega digital: capture evidência que sirva para faturar",
+    "description": "A foto existe, mas está ilegível e não permite associar a entrega ao pedido. Digitalizar o comprovante só melhora o processo quando a evidência atende ao uso esperado.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A foto existe, mas está ilegível e não permite associar a entrega ao pedido. Digitalizar o comprovante só melhora o processo quando a evidência atende ao uso esperado. O requisito precisa ser conhecido antes de o veículo sair.",
+    "takeaway": "Teste captura em campo e retorno de falha.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina campos, legibilidade, vínculo e condição de aceite com o cliente e os responsáveis. Observe os cuidados de privacidade e acesso pertinentes. Não capture informação pessoal sem finalidade operacional definida e tratamento adequado."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, mil entregas geram mil arquivos, mas cem exigem nova pesquisa por falta de identificação. A taxa de arquivo recebido é 100%; a taxa de evidência utilizável é 90%. Os indicadores medem resultados diferentes e devem aparecer separadamente."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Teste captura em campo e retorno de falha. A equipe precisa saber quando repetir a evidência e como encaminhar uma exceção. Acompanhe prazo até disponibilidade e pendências de faturamento para conferir se a solução reduziu o trabalho posterior."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "prazo-entrega-faturamento-recebimento",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "custo-transferencia-entre-filiais",
+    "title": "Transferência entre filiais: atribua custo sem duplicar a receita",
+    "description": "Uma carga passa por duas unidades e cada uma mostra uma parcela do serviço. Sem critérios comuns, a consolidação pode duplicar receita ou esconder custo de transferência.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Uma carga passa por duas unidades e cada uma mostra uma parcela do serviço. Sem critérios comuns, a consolidação pode duplicar receita ou esconder custo de transferência. O relatório precisa separar a visão da filial da visão da empresa.",
+    "takeaway": "Acompanhe transporte, manuseio e conexão pelo fluxo completo.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina objetos de custo, etapas e regras internas de atribuição. Movimentações gerenciais entre unidades não representam automaticamente receita externa. A reconciliação deve mostrar como os relatórios locais chegam ao total consolidado, respeitando a estrutura jurídica e contábil pertinente."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo gerencial, o cliente paga R$ 1.000 e duas unidades atribuem R$ 600 e R$ 400 ao serviço. Se uma transferência interna de R$ 300 for somada como nova receita externa, o consolidado será inflado. Preserve a identificação da natureza de cada linha."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Acompanhe transporte, manuseio e conexão pelo fluxo completo. Mudanças de critério devem ser explicadas para não parecerem melhora operacional. Use a análise para discutir eficiência e serviço, sem premiar uma unidade por transferir o problema para outra."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "rateio-custos-compartilhados-filiais",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "contrato-dedicado-capacidade-ociosidade",
+    "title": "Contrato dedicado: quem remunera a capacidade que ficou reservada?",
+    "description": "O cliente utiliza menos viagens do que previa, mas os veículos continuam exclusivos. A contribuição do contrato depende da reserva, do volume e das condições comerciais.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O cliente utiliza menos viagens do que previa, mas os veículos continuam exclusivos. A contribuição do contrato depende da reserva, do volume e das condições comerciais. O acompanhamento deve separar demanda menor de falha de disponibilidade.",
+    "takeaway": "Compare o realizado com as premissas comerciais e negocie mudanças de escopo quando necessário.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Reconstrua os recursos comprometidos e a possibilidade real de compartilhamento. Registre franquia, disponibilidade e excedentes conforme o acordo. Uma capacidade que pode atender outros clientes é diferente de um recurso impedido contratualmente de fazê-lo."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, R$ 90 mil de estrutura atendem 300 viagens previstas, mas apenas 200 são solicitadas. O custo médio observado muda de R$ 300 para R$ 450 por viagem. Isso não demonstra que executar cada viagem passou a custar R$ 150 adicionais."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Compare o realizado com as premissas comerciais e negocie mudanças de escopo quando necessário. A decisão deve considerar receita, custos evitáveis e prazo de adaptação. Preserve a qualidade de atendimento ao avaliar alternativas de aproveitamento da capacidade."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "franquia-minima-servico-logistico",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "ramp-up-contrato-logistico-custos",
+    "title": "Ramp-up de contrato logístico: orce a curva de entrada antes da operação plena",
+    "description": "Um contrato rentável em regime estável pode consumir caixa durante a implantação. Treinamento, baixa utilização e ajustes acontecem antes da receita prevista.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "Um contrato rentável em regime estável pode consumir caixa durante a implantação. Treinamento, baixa utilização e ajustes acontecem antes da receita prevista. O orçamento precisa representar essa curva, em vez de começar pelo desempenho final.",
+    "takeaway": "Defina marcos de aceite e critérios para ampliar volume.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Separe preparação, entrada gradual e estabilização. Para cada fase, estime volume, recursos e desembolso com responsáveis pelas premissas. Custos temporários devem ter condição de encerramento, para não permanecerem na operação sem revisão."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a estrutura mensal custa R$ 100 mil e a contribuição antes dessa estrutura começa em R$ 40 mil, depois R$ 80 mil e chega a R$ 120 mil. Os dois primeiros meses consomem R$ 80 mil nessa leitura simplificada, antes dos demais fluxos."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Defina marcos de aceite e critérios para ampliar volume. Acompanhe qualidade e produtividade junto com caixa. Quando a curva se afasta do plano, revise as causas e os compromissos seguintes antes de assumir que a estabilidade chegará automaticamente no mês seguinte."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "implantacao-cliente-logistico",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "passagem-turno-logistica-pendencias",
+    "title": "Passagem de turno: transfira decisões pendentes, além do volume produzido",
+    "description": "O próximo turno recebe uma fila, mas não sabe quais pedidos foram bloqueados nem quem autorizou a exceção.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O próximo turno recebe uma fila, mas não sabe quais pedidos foram bloqueados nem quem autorizou a exceção. A continuidade depende de informação sobre condição, prioridade e próxima ação. Um resumo de produção não substitui essa passagem.",
+    "takeaway": "Reserve um momento de conferência das pendências críticas e mantenha um histórico acessível.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina um registro curto com pendências, riscos de corte, recursos indisponíveis e responsáveis. Separe fatos confirmados de hipóteses. O turno que entra deve reconhecer o que precisa executar e o que ainda depende de decisão de outra área."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, cem pedidos permanecem abertos, mas vinte aguardam cadastro e dez já estão separados sem confirmação. Tratar todos como novos pedidos gera retrabalho e pode duplicar movimentações. A passagem deve preservar estágio e identificação."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Reserve um momento de conferência das pendências críticas e mantenha um histórico acessível. Evite informação apenas verbal ou em mensagens dispersas. Acompanhe erros de continuidade para ajustar o conteúdo, sem transformar o registro em um relatório longo que ninguém consulta."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "reuniao-diaria-gestao-excecoes-logistica",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "dicionario-indicadores-logisticos",
+    "title": "Dicionário de indicadores: faça as áreas calcularem o mesmo número",
+    "description": "O comercial e a operação apresentam pontualidades diferentes usando a mesma base de pedidos. A divergência pode estar no corte, no denominador ou na data utilizada.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "O comercial e a operação apresentam pontualidades diferentes usando a mesma base de pedidos. A divergência pode estar no corte, no denominador ou na data utilizada. Antes de discutir desempenho, é necessário definir o cálculo de forma reproduzível.",
+    "takeaway": "Mantenha versão e responsável pela definição.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASCM: escopo da gestão da cadeia de suprimentos",
+        "url": "https://www.ascm.org/topics/supply-chain-management/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Registre nome, finalidade, fórmula, unidade, fonte, calendário e exclusões. Defina como tratar cancelamentos, entregas parciais e dados ausentes. Uma regra conhecida permite distinguir mudança real de desempenho de alteração na preparação da informação."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, 95 de cem pedidos concluídos foram pontuais, mas há vinte pedidos atrasados ainda abertos. A taxa sobre concluídos é 95%; ela não descreve a situação de toda a carteira. A base escolhida precisa acompanhar a pergunta que o indicador pretende responder."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Mantenha versão e responsável pela definição. Quando o método muda, explique o efeito e preserve comparações coerentes. Teste o cálculo com uma pequena amostra rastreável antes de automatizar, evitando reproduzir uma interpretação diferente em vários painéis."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "indicadores-transportadora-scor",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "folha-verificacao-ocorrencias-logistica",
+    "title": "Folha de verificação: colete ocorrências sem depender da memória",
+    "description": "A equipe lembra dos problemas mais recentes e conclui que eles são os mais frequentes. Uma coleta estruturada permite observar o processo com menos dependência da memória.",
+    "category": "Operação e execução",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "intro": "A equipe lembra dos problemas mais recentes e conclui que eles são os mais frequentes. Uma coleta estruturada permite observar o processo com menos dependência da memória. A folha de verificação deve ser simples o suficiente para funcionar durante o trabalho.",
+    "takeaway": "Teste o formulário em um período curto, confira dúvidas e revise os campos.",
+    "sources": [
+      {
+        "id": "metodo",
+        "name": "ASQ: ferramentas de qualidade",
+        "url": "https://asq.org/quality-resources/quality-tools"
+      }
+    ],
+    "sections": [
+      {
+        "id": "criterios",
+        "title": "O que precisa ficar definido",
+        "paragraphs": [
+          "Defina evento, período, local e categorias antes de iniciar. Use descrições que duas pessoas consigam aplicar de forma semelhante. Se a mesma ocorrência pode entrar em mais de um grupo, documente a regra para que a análise não conte casos de maneiras incompatíveis."
+        ]
+      },
+      {
+        "id": "exemplo",
+        "title": "Exemplo ilustrativo e limites da leitura",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, quarenta ocorrências registradas incluem vinte sem categoria utilizável. A base ainda não permite um diagnóstico preciso por motivo. É melhor reconhecer a limitação e ajustar a coleta do que distribuir os casos desconhecidos por suposição."
+        ]
+      },
+      {
+        "id": "aplicacao",
+        "title": "Como aplicar e conferir o resultado",
+        "paragraphs": [
+          "Teste o formulário em um período curto, confira dúvidas e revise os campos. Depois, acompanhe completude e uso da informação. A coleta deve apoiar uma decisão concreta, evitando solicitar detalhes que ninguém utiliza ou que a equipe não consegue observar com confiança."
+        ]
+      },
+      {
+        "id": "referencia-metodo",
+        "title": "Referência e aplicação gerencial",
+        "paragraphs": [
+          "A ASQ inclui a folha de verificação entre as ferramentas de coleta e análise."
+        ],
+        "sourceIds": [
+          "metodo"
+        ]
+      }
+    ],
+    "related": [
+      "pareto-ocorrencias-logisticas-prioridade",
+      "plano-acao-90-dias-transportadora"
+    ],
+    "cta": {
+      "title": "Leve a análise para a operação",
+      "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
+      "href": "/metodologia",
+      "label": "Conhecer o Programa D90"
+    }
   }
 ]
