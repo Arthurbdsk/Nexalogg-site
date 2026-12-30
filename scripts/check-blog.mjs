@@ -53,5 +53,7 @@ assert.equal(unknown.status, 404, 'Artigo inexistente deve retornar 404');
 const home = await (await fetch(base + '/')).text();
 assert(home.includes('/blog/' + posts[0].slug), 'Entrevista ausente na home');
 const hub = await (await fetch(base + '/blog')).text();
-for (const post of posts) assert(hub.includes('href="/blog/' + post.slug + '"'), 'Artigo ausente no hub');
+let listed=hub;
+for(let page=2;page<=Math.ceil(posts.length/12);page++) listed+=await(await fetch(base+'/blog?pagina='+page)).text();
+for (const post of posts) assert(listed.includes('href="/blog/' + post.slug + '"'), 'Artigo ausente na paginação');
 console.log('OK sitemap, RSS, links do blog, destaque na home e 404');
