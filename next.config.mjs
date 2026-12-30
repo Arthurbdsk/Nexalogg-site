@@ -57,6 +57,10 @@ const nextConfig = {
     return [
       { source: '/:path*', headers: securityHeaders },
       {
+        source: '/conteudo/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: isPreviewDeployment ? 'noindex, nofollow' : 'noindex, follow' }],
+      },
+      {
         source: '/fonts/:path*',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
       },

@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+const base=(process.argv[2]??'http://localhost:3196').replace(/\/$/,'');
+const paths=['/','/nexacash','/metodologia','/solucoes','/blog','/blog/custo-de-servir-cliente-transportadora'];
+for(const path of paths){const r=await fetch(base+path);assert.equal(r.status,200,path);const html=await r.text();const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??'';assert(main.replace(/<script\b[\s\S]*?<\/script>/gi,'').replace(/<[^>]*>/g,' ').trim().length>200,path+' must have server-rendered content');assert.match(html,/<h1\b/i);assert.match(html,/<nav\b/i);assert.match(html,/<header\b/i);assert.match(html,/politica-de-privacidade/);assert.match(html,/termos-de-uso/);assert(!/noindex/i.test(r.headers.get('x-robots-tag')??''),path);}
+for(const bot of ['Googlebot','OAI-SearchBot','GPTBot','ClaudeBot','PerplexityBot','Google-Extended']){const r=await fetch(base+'/nexacash',{headers:{'user-agent':bot}});assert.equal(r.status,200,bot);assert((await r.text()).includes('Conciliação automática pelo Open Finance'),bot+' HTML');}
+const robots=await(await fetch(base+'/robots.txt')).text();assert.match(robots,/User-agent: \*/i);assert.match(robots,/Allow: \//);assert(!/Disallow:\s*\/\s*$/m.test(robots));
+console.log('OK 6 páginas: HTML no servidor, semântica e indexação; 6 user agents: HTTP 200 e texto; robots público. Não comprova acesso a partir dos IPs reais dos robôs ou regras privadas do WAF.');

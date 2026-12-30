@@ -1,8 +1,10 @@
 # NEXALLOG
 
-Site institucional da NEXALLOG. Consultoria para empresas e empresários de Transportes e Logística:
-diagnóstico financeiro e operacional, identificação de causas estruturais, plano de ação de 90 dias
-e suporte na execução.
+A NEXALLOG atua com empresas e empresários de Transportes e Logística em diagnóstico financeiro e operacional, identificação de causas estruturais, plano de ação de 90 dias e suporte na execução.
+
+A NEXACASH reúne fluxo de caixa, projeções e resultado em tempo real para apoiar decisões mais rápidas e uma gestão financeira estratégica em empresas de Transporte e Logística.
+
+Este repositório contém o site institucional, não o código da plataforma financeira parceira. Consulte [o produto](https://www.nexallog.com.br/nexacash), [o blog](https://www.nexallog.com.br/blog) e [o mapa de conteúdo](https://www.nexallog.com.br/llms.txt). Preços, condições e integrações devem ser confirmados na contratação.
 
 ## Stack
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { siteConfig } from './site';
+import { aiReferralPayload } from './ai-referrals';
 
 /**
  * Eventos de conversão previstos para o site. Os nomes são estáveis e podem ser
@@ -41,14 +42,16 @@ const analyticsEnabled = () =>
  */
 export function track(event: AnalyticsEvent, payload: EventPayload = {}) {
   if (typeof window === 'undefined') return;
-  const data = { event, ...payload };
+  // No cookies or browser storage. Referrer may be absent or intentionally reduced.
+  const enrichedPayload = { ...payload, ...aiReferralPayload(document.referrer) };
+  const data = { event, ...enrichedPayload };
 
   if (Array.isArray(window.dataLayer)) {
     window.dataLayer.push(data);
   }
 
   if (typeof window.gtag === 'function' && siteConfig.analytics.ga4Id) {
-    window.gtag('event', event, payload);
+    window.gtag('event', event, enrichedPayload);
   }
 
   if (!analyticsEnabled() && process.env.NODE_ENV === 'development') {

@@ -10,3 +10,6 @@ npm-debug.log*
 .vercel
 tsconfig.tsbuildinfo
 .eslintcache
+/output/seo/
+/tmp/seo-gsc/
+/tmp/seo-gsc-ai/

@@ -88,6 +88,16 @@
             "href": "/blog/saldo-minimo-caixa-operacional",
             "context": "Para transformar a visão financeira em uma regra de reserva, consulte",
             "label": "como dimensionar o saldo mínimo de caixa"
+          },
+          {
+            "context": "Se a equipe acumula tarefas administrativas, comece pela",
+            "label": "rotina financeira de uma transportadora pequena",
+            "href": "/blog/controle-financeiro-transportadora-pequena"
+          },
+          {
+            "href": "/blog/custo-de-servir-cliente-transportadora",
+            "label": "custo de servir",
+            "context": "Para entender o esforço que cada contrato exige, detalhe o"
           }
         ]
       },
@@ -313,7 +323,14 @@
         "sourceIds": [
           "scor"
         ],
-        "formula": "Margem de contribuição = receita líquida − custos variáveis do serviço"
+        "formula": "Margem de contribuição = receita líquida − custos variáveis do serviço",
+        "links": [
+          {
+            "href": "/blog/custo-de-servir-cliente-transportadora",
+            "label": "custo de servir",
+            "context": "Além dos custos diretamente associados à viagem, avalie o"
+          }
+        ]
       },
       {
         "id": "exemplo",
@@ -434,7 +451,7 @@
     "description": "Compare DRE e fluxo de caixa com um exemplo. Entenda competência, recebimento, depreciação, financiamento e projeção financeira na transportadora.",
     "category": "Gestão financeira",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2026-12-30",
     "intro": "A DRE pode mostrar lucro enquanto o banco mostra uma semana sem dinheiro para pagar combustível e folha. Resultado e disponibilidade financeira são medidos por critérios distintos. Entender a diferença muda decisões sobre contratação, investimento e retirada de recursos.",
     "takeaway": "A DRE explica a formação do resultado. A projeção de caixa ajuda a avaliar a capacidade de pagar compromissos nas datas previstas.",
     "sources": [
@@ -445,6 +462,20 @@
       }
     ],
     "sections": [
+      {
+        "id": "resposta-direta",
+        "title": "Qual a diferença entre DRE e fluxo de caixa na transportadora?",
+        "paragraphs": [
+          "A DRE mostra receitas, custos e despesas reconhecidos no período; o fluxo de caixa mostra os recebimentos e pagamentos nas respectivas datas. Por isso uma transportadora pode registrar lucro e enfrentar falta de caixa enquanto aguarda o pagamento dos clientes. A gestão precisa reconciliar os dois controles, considerando também investimentos, empréstimos e capital de giro."
+        ],
+        "links": [
+          {
+            "href": "/blog/indicadores-transportadora-scor",
+            "label": "indicadores de transportadora",
+            "context": "Para conectar resultado e caixa à execução, acompanhe os"
+          }
+        ]
+      },
       {
         "id": "criterios",
         "title": "Resultado e pagamento podem ocorrer em períodos diferentes",
@@ -575,7 +606,7 @@
     "description": "Monte um painel de KPIs para transportadoras com entrega no prazo, custo por km, margem por contrato, utilização de capacidade e recebimento.",
     "category": "Operação e execução",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2026-12-30",
     "intro": "Um painel com dezenas de números pode deixar o gestor sem resposta para uma pergunta básica: qual ação vai melhorar o resultado? O indicador precisa ter definição, responsável e consequência na rotina. A transportadora deve acompanhar serviço, custo, capacidade e caixa com critérios que permitam comparar períodos e investigar desvios.",
     "takeaway": "Escolha indicadores que se complementam. Melhorar produtividade sem acompanhar qualidade pode aumentar retrabalho e custo de servir.",
     "sources": [
@@ -586,6 +617,13 @@
       }
     ],
     "sections": [
+      {
+        "id": "resposta-direta",
+        "title": "Quais indicadores acompanhar em uma transportadora?",
+        "paragraphs": [
+          "Uma transportadora precisa acompanhar, em conjunto, nível de serviço, produtividade, margem de contribuição, custo de servir, prazo de recebimento e fluxo de caixa. A seleção depende do modelo operacional: defina fórmula, fonte, responsável e frequência para cada indicador antes de comparar resultados. Faturamento isolado não mostra se o contrato gera margem e dinheiro disponível."
+        ]
+      },
       {
         "id": "equilibrio",
         "title": "Uma referência global para organizar a discussão",
@@ -1201,7 +1239,7 @@
     "description": "Estime o custo total de um contrato com transporte, equipe dedicada, atendimento e retrabalho. Compare o resultado com um simulador por cliente.",
     "category": "Custos e margem",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2026-12-30",
     "calculator": "cost-to-serve",
     "intro": "Dois clientes podem comprar o mesmo volume de transporte e consumir quantidades muito diferentes de trabalho. Conferências extras, reentregas, cobranças contestadas e integração manual ocupam pessoas e sistemas. O custo de servir organiza esse consumo para mostrar o que o contrato realmente deixa depois de ser atendido.",
     "takeaway": "Distribua custos por atividades que expliquem o consumo de recursos. Ratear tudo pelo faturamento pode esconder o cliente que exige mais trabalho.",
@@ -1213,6 +1251,13 @@
       }
     ],
     "sections": [
+      {
+        "id": "resposta-direta",
+        "title": "O que é custo de servir e como calcular?",
+        "paragraphs": [
+          "Custo de servir é o custo das atividades necessárias para atender um cliente, incluindo execução, atendimento, ocorrências, cobrança e retrabalho. Para calculá-lo, identifique os recursos consumidos, escolha direcionadores coerentes e atribua os custos ao período e ao cliente analisado. Não confunda esse valor com o preço do frete ou apenas com o custo por quilômetro."
+        ]
+      },
       {
         "id": "atividade",
         "title": "Comece pela atividade e pelo recurso consumido",
@@ -1746,6 +1791,11 @@
             "href": "/blog/pagamentos-duplicados-prevencao",
             "context": "Quando a diferença indica duas saídas para a mesma obrigação, examine",
             "label": "a prevenção de pagamentos duplicados"
+          },
+          {
+            "context": "Para escolher como executar essa rotina, compare",
+            "label": "NEXACASH e planilha",
+            "href": "/blog/nexacash-ou-planilha-controle-financeiro"
           }
         ]
       },
@@ -3560,7 +3610,7 @@
     "description": "Estruture a comparação entre frota própria e terceirização com custos evitáveis, capacidade, investimento e nível de serviço na mesma base.",
     "category": "Custos e margem",
     "publishedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-30",
     "intro": "Comparar a parcela de um veículo com o preço cobrado por um terceiro coloca bases diferentes lado a lado. Uma decisão sobre o modelo de atendimento precisa reunir operação, investimento, disponibilidade e os custos que efetivamente mudam entre as alternativas.",
     "takeaway": "Compare o serviço completo e os efeitos incrementais de cada modelo, deixando explícita a estrutura que continuará existindo.",
     "sources": [
@@ -3571,6 +3621,13 @@
       }
     ],
     "sections": [
+      {
+        "id": "qual-modelo",
+        "title": "Frota própria ou terceirizada: qual é melhor?",
+        "paragraphs": [
+          "A frota própria pode atender melhor uma operação previsível, com utilização consistente e necessidade de controle dedicado. A terceirização pode ser mais adequada quando a demanda oscila ou quando preservar caixa e flexibilizar capacidade é prioritário. Nenhum modelo é sempre mais barato: compare o mesmo nível de serviço, os custos que realmente mudam e os compromissos de pagamento em cada alternativa."
+        ]
+      },
       {
         "id": "base",
         "title": "Mantenha demanda e nível de serviço equivalentes",
@@ -8545,6 +8602,13 @@
         ],
         "sourceIds": [
           "referencia"
+        ],
+        "links": [
+          {
+            "context": "Quando a escolha imediata envolve o controle financeiro, examine",
+            "label": "a comparação entre NEXACASH e planilha",
+            "href": "/blog/nexacash-ou-planilha-controle-financeiro"
+          }
         ]
       },
       {
@@ -11132,6 +11196,271 @@
       "text": "Conheça o Programa D90 para conectar diagnóstico, prioridades e acompanhamento da execução.",
       "href": "/metodologia",
       "label": "Conhecer o Programa D90"
+    }
+  },
+  {
+    "slug": "nexacash-ou-planilha-controle-financeiro",
+    "title": "NEXACASH ou planilha: qual faz sentido para o controle financeiro da transportadora?",
+    "description": "Compare NEXACASH e planilha por rotina, conciliação e projeção de caixa. Entenda quando manter o controle atual e o que validar antes de migrar.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "intro": "Uma planilha bem mantida pode atender uma rotina simples. Um sistema também pode receber dados incompletos e produzir uma visão pouco confiável. A escolha entre planilha e NEXACASH precisa considerar o trabalho financeiro da transportadora, as exceções e as condições de implantação, além da aparência do painel.",
+    "takeaway": "Escolha pela rotina que a empresa precisa executar. Valide o caminho entre obrigação, movimentação bancária e previsão antes de assumir que trocar a ferramenta resolverá o controle.",
+    "sources": [
+      {
+        "id": "nexacash",
+        "name": "NEXALLOG: recursos apresentados da NEXACASH",
+        "url": "https://www.nexallog.com.br/nexacash"
+      },
+      {
+        "id": "excel",
+        "name": "Microsoft: colaboração em pastas de trabalho do Excel",
+        "url": "https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring"
+      },
+      {
+        "id": "open-finance",
+        "name": "Banco Central do Brasil: perguntas frequentes sobre Open Finance",
+        "url": "https://www.bcb.gov.br/meubc/faqs/s/open-finance"
+      }
+    ],
+    "sections": [
+      {
+        "id": "qual-escolher",
+        "title": "Qual é melhor para a transportadora: NEXACASH ou planilha?",
+        "paragraphs": [
+          "A planilha pode ser a melhor escolha quando a base é simples, a equipe consegue conferir os registros e a atualização cabe na rotina. Ela permite modelar cenários próprios sem implantar outra plataforma. A NEXACASH merece uma demonstração quando a dificuldade está em conciliar movimentações, organizar obrigações e produzir projeções sem repetir tarefas. Sua apresentação inclui conciliação pelo Open Finance, projeção de caixa e classificação de despesas. Antes de decidir, confirme cobertura bancária, tratamento de exceções, permissões, suporte, preço e condições de saída. Essas condições não estão todas detalhadas publicamente e não devem ser presumidas."
+        ],
+        "sourceIds": [
+          "nexacash"
+        ]
+      },
+      {
+        "id": "criterios",
+        "title": "Compare tarefas e condições verificáveis",
+        "paragraphs": [
+          "Liste as tarefas que precisam funcionar: registrar uma obrigação, vincular um recebimento parcial, tratar um estorno e explicar uma diferença de saldo. Registre quem faz cada etapa e onde pesquisa os documentos. Uma comparação por tarefas mostra o esforço que será mantido, reduzido ou transferido na mudança.",
+          "Planilhas não são necessariamente arquivos isolados enviados por e-mail. A Microsoft oferece coautoria em versões e condições compatíveis do Excel. Portanto, a comparação não deve afirmar que elas nunca permitem colaboração. Examine o controle real da empresa, incluindo acesso, versões, responsabilidade por fórmulas e continuidade na ausência de uma pessoa."
+        ],
+        "sourceIds": [
+          "excel"
+        ],
+        "table": {
+          "headers": [
+            "Critério",
+            "Planilha",
+            "NEXACASH"
+          ],
+          "rows": [
+            [
+              "Cenários próprios",
+              "Fórmulas e estrutura definidas pela equipe",
+              "Validar os cenários disponíveis na demonstração"
+            ],
+            [
+              "Conciliação",
+              "Depende do modelo e das integrações adotadas",
+              "Conciliação automática pelo Open Finance apresentada"
+            ],
+            [
+              "Projeção",
+              "Premissas e fórmulas mantidas pela equipe",
+              "Projeção de caixa futuro apresentada"
+            ],
+            [
+              "Documentos",
+              "Organização conforme o controle implantado",
+              "Organização documental e contas a pagar e receber apresentadas"
+            ],
+            [
+              "Custo total",
+              "Licenças, manutenção e tempo de trabalho",
+              "Solicitar preço, implantação, suporte e condições contratuais"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "automacao",
+        "title": "Automação ainda exige conferência de significado",
+        "paragraphs": [
+          "O Banco Central explica que o compartilhamento de dados no Open Finance depende de autorização. Isso não comprova a cobertura de qualquer banco ou conta na NEXACASH. Confirme instituições, dados e condições da jornada antes da contratação, sem tratar uma funcionalidade divulgada como atendimento universal.",
+          "Uma movimentação importada pode estar correta e continuar sem classificação adequada. Um crédito pode ser recebimento de cliente, transferência própria ou financiamento. Teste o vínculo com as obrigações, a revisão das classificações e o tratamento das pendências. A empresa continua precisando de responsáveis pelo que o sistema não consegue resolver sozinho."
+        ],
+        "sourceIds": [
+          "open-finance"
+        ],
+        "links": [
+          {
+            "context": "Para conferir o vínculo entre extrato e controle interno, consulte",
+            "label": "o guia de conciliação bancária",
+            "href": "/blog/conciliacao-bancaria-transportadora"
+          }
+        ]
+      },
+      {
+        "id": "piloto",
+        "title": "Faça um piloto que permita recusar a mudança",
+        "paragraphs": [
+          "Escolha um período encerrado e transações que a equipe consiga reconstruir. Inclua recebimento parcial, compra no cartão, transferência e estorno. Preserve a base original e compare resultado, pendências e esforço de preparação. Não execute pagamentos reais apenas para demonstrar o funcionamento da plataforma.",
+          "Em um exemplo ilustrativo, preparar o relatório passa de quatro para duas horas por semana. Isso libera duas horas, mas não representa automaticamente redução de folha. Compare o uso possível desse tempo com os custos de contratação, implantação e revisão. Não existe neste artigo uma estimativa de economia de clientes da NEXALLOG.",
+          "A decisão pode ser manter a planilha, adotar a NEXACASH ou organizar primeiro o cadastro. Defina critérios de aceite e uma forma de recuperar os registros se a implantação não atender ao combinado. A mudança deve manter a capacidade de conferir a informação, não criar dependência de um painel que ninguém consegue explicar."
+        ],
+        "bullets": [
+          "Saldo e transações conferidos na mesma base.",
+          "Exceções representativas testadas.",
+          "Responsáveis e permissões confirmados.",
+          "Preço e suporte esclarecidos antes da decisão.",
+          "Exportação e encerramento avaliados com o fornecedor."
+        ]
+      }
+    ],
+    "related": [
+      "conciliacao-bancaria-transportadora",
+      "escolher-erp-transportadora-requisitos",
+      "controle-financeiro-transportadora-pequena"
+    ],
+    "cta": {
+      "title": "Compare com a sua rotina financeira",
+      "text": "Conheça a apresentação da NEXACASH e leve os cenários da empresa para uma conversa sobre aderência e implantação.",
+      "href": "/nexacash",
+      "label": "Conhecer a NEXACASH"
+    }
+  },
+  {
+    "slug": "controle-financeiro-transportadora-pequena",
+    "title": "Controle financeiro de transportadora pequena: uma rotina para quem acumula funções",
+    "description": "Organize contas, conciliação e previsão em uma transportadora pequena. Veja uma rotina enxuta, um exemplo ilustrativo e quando avaliar automação.",
+    "category": "Gestão financeira",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "intro": "Em uma transportadora pequena, quem atende o cliente muitas vezes também confere a cobrança e organiza o pagamento. O controle precisa funcionar com essa capacidade limitada. A prioridade é saber quais compromissos existem, o que foi realizado e quais decisões precisam acontecer antes do próximo vencimento.",
+    "takeaway": "Comece com obrigações identificadas, conciliação e previsão por data. Avalie a automação depois de definir quem resolve diferenças e mantém as premissas.",
+    "sources": [
+      {
+        "id": "nexacash",
+        "name": "NEXALLOG: recursos apresentados da NEXACASH",
+        "url": "https://www.nexallog.com.br/nexacash"
+      },
+      {
+        "id": "projecao",
+        "name": "BDC: planejamento de fluxo de caixa",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+      }
+    ],
+    "sections": [
+      {
+        "id": "primeira-decisao",
+        "title": "O que uma transportadora pequena precisa controlar primeiro?",
+        "paragraphs": [
+          "Ela precisa distinguir dinheiro livre, compromissos confirmados e recebimentos ainda incertos. Isso pode começar em uma planilha confiável, desde que a equipe consiga mantê-la. O objetivo é identificar falta de caixa antes do vencimento e localizar a obrigação que explica cada movimentação.",
+          "Este roteiro atende uma equipe administrativa enxuta em que as mesmas pessoas acumulam funções. Não estabelece enquadramento por faturamento nem substitui orientação contábil. Várias unidades, aprovações complexas ou requisitos específicos de clientes podem exigir um desenho mais amplo, mesmo quando a empresa se considera pequena."
+        ]
+      },
+      {
+        "id": "base-minima",
+        "title": "Monte uma base que outra pessoa consiga conferir",
+        "paragraphs": [
+          "Cada obrigação deve ter identificador, cliente ou fornecedor, valor, vencimento, situação e documento de suporte. Separe data do serviço, emissão e liquidação quando forem diferentes. A descrição precisa permitir reconhecer a origem sem depender da memória de quem lançou.",
+          "Registre recebimentos parciais e parcelas preservando o documento original. Transferência entre contas próprias muda saldo, mas não representa uma nova venda. Confira as contas utilizadas pela empresa e mantenha recursos pessoais separados do controle operacional.",
+          "Defina horário de atualização e substituto. Se apenas uma pessoa entende as fórmulas ou sabe localizar os documentos, uma ausência interrompe a gestão. Uma instrução curta sobre lançamento, conferência e pendência pode ser mais útil que um painel amplo sem responsável."
+        ],
+        "links": [
+          {
+            "context": "Para organizar a relação entre extrato e obrigações, veja",
+            "label": "a conciliação bancária na transportadora",
+            "href": "/blog/conciliacao-bancaria-transportadora"
+          }
+        ]
+      },
+      {
+        "id": "calendario",
+        "title": "Leia as datas antes de assumir novos pagamentos",
+        "paragraphs": [
+          "Em um exemplo ilustrativo, a empresa começa com R$ 20 mil disponíveis, recebe R$ 15 mil na sexta e paga R$ 25 mil na quarta. O saldo final seria positivo, mas faltam R$ 5 mil na quarta se não houver outra entrada. A soma da semana esconde o intervalo em que o dinheiro ainda não chegou.",
+          "Classifique o estágio de cada recebimento: serviço não faturado, documento enviado, aceite pendente ou título vencido. Não trate uma promessa como saldo livre. O BDC recomenda usar projeções e confrontá-las com o realizado; na aplicação desta rotina, registre qual premissa mudou e quem precisa agir."
+        ],
+        "sourceIds": [
+          "projecao"
+        ],
+        "table": {
+          "headers": [
+            "Rotina",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "Atualização das obrigações",
+              "O que entrou, mudou ou foi cancelado?"
+            ],
+            [
+              "Conciliação",
+              "O banco corresponde ao controle?"
+            ],
+            [
+              "Revisão das próximas datas",
+              "Qual compromisso exige decisão antecipada?"
+            ],
+            [
+              "Tratamento das pendências",
+              "Quem resolve e até quando?"
+            ],
+            [
+              "Comparação com a previsão",
+              "Qual premissa deixou de valer?"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "context": "Para ampliar o horizonte mantendo as datas visíveis, consulte",
+            "label": "a projeção de caixa de 13 semanas",
+            "href": "/blog/projecao-caixa-13-semanas-transportadora"
+          }
+        ]
+      },
+      {
+        "id": "automacao",
+        "title": "Quando vale avaliar a NEXACASH?",
+        "paragraphs": [
+          "Avalie quando a coleta, a cópia e a conferência repetidas consomem a capacidade que deveria servir à decisão. A apresentação da NEXACASH inclui contas a pagar e receber, conciliação pelo Open Finance, projeções e envio consolidado para a contabilidade. Esses recursos são uma base para testar aderência, não uma promessa de eliminar toda a administração.",
+          "Leve à demonstração um recebimento parcial, uma transferência, uma despesa de cartão e uma obrigação sem documento. Acompanhe o caminho até o relatório. Confirme bancos atendidos, permissões, implantação, suporte e condições comerciais. Não há neste roteiro uma afirmação de preço ou de cobertura universal.",
+          "Se falta disciplina de registro, organize a rotina antes de trocar a ferramenta. Se a base está conferida e o trabalho repetitivo limita a análise, um piloto pode mostrar se a automação libera capacidade utilizável. A decisão deve preservar a possibilidade de conferir e recuperar a informação."
+        ],
+        "sourceIds": [
+          "nexacash"
+        ],
+        "links": [
+          {
+            "context": "Para comparar as alternativas com os mesmos critérios, leia",
+            "label": "NEXACASH ou planilha",
+            "href": "/blog/nexacash-ou-planilha-controle-financeiro"
+          }
+        ]
+      },
+      {
+        "id": "primeiro-ciclo",
+        "title": "Como começar sem interromper a operação",
+        "paragraphs": [],
+        "bullets": [
+          "Escolha as contas e o período que serão conferidos primeiro.",
+          "Registre obrigações e documentos sem tentar reconstruir todo o passado de uma vez.",
+          "Separe pendências do saldo confirmado.",
+          "Teste a previsão com as datas reais dos vencimentos.",
+          "Ao fim do primeiro ciclo, corrija a origem dos erros recorrentes."
+        ]
+      }
+    ],
+    "related": [
+      "nexacash-ou-planilha-controle-financeiro",
+      "saldo-minimo-caixa-operacional",
+      "gestao-financeira-para-transportadoras"
+    ],
+    "cta": {
+      "title": "Avalie o controle adequado para a empresa",
+      "text": "Conheça a NEXACASH e leve a rotina da transportadora para discutir o que precisa ser organizado e o que pode ser automatizado.",
+      "href": "/nexacash",
+      "label": "Conhecer os controles da NEXACASH"
     }
   }
 ]

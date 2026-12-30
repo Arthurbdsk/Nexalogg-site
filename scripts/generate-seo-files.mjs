@@ -126,6 +126,8 @@ const llms = '# NEXALLOG\n\nGestão financeira e operacional para Transporte e L
   routes.filter((route) => !route.path.startsWith('/blog/') && !route.path.startsWith('/solucoes/')).map((route) => '- ' + siteUrl + route.path).join('\n') +
   '\n\n## Blog\n\nConteúdo editorial em português, com exemplos ilustrativos e referências primárias.\n\n' +
   posts.map((post) => '- [' + post.title + '](' + siteUrl + '/blog/' + post.slug + '): ' + post.description).join('\n') +
+  '\n\n## Versões em Markdown\n\nRepresentações dos mesmos artigos, geradas da fonte editorial original. As páginas HTML acima são as versões canônicas; os arquivos abaixo não são destinados à indexação como artigos independentes. Calculadoras e vídeos interativos permanecem na versão HTML.\n\n' +
+  posts.map((post) => '- [' + post.title + '](' + siteUrl + '/conteudo/' + post.slug + ')').join('\n') +
   '\n\n## Contato\n\n- E-mail: contato@nexallog.com\n- WhatsApp: +55 11 98146-8028\n';
 writeFileSync(resolve(root, 'public/llms.txt'), llms);
 
