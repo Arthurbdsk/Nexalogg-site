@@ -121,7 +121,7 @@ export function ProblemsSection() {
                         isActive ? 'scale-y-100' : 'scale-y-0',
                       )}
                     />
-                    <span className="w-8 text-[0.75rem] font-bold tracking-[0.12em] text-accent">
+                    <span className="w-8 text-[0.75rem] font-bold tracking-[0.12em] text-content/80">
                       {t(problem.index)}
                     </span>
                     <span className="font-bold text-[1.25rem] leading-tight">
@@ -176,7 +176,7 @@ export function ProblemsSection() {
                       aria-controls={`${baseId}-mobile-${problem.id}`}
                       className="flex w-full items-center gap-4 py-4 pr-1.5 text-left"
                     >
-                      <span className="w-7 text-[0.75rem] font-bold tracking-[0.12em] text-accent">
+                      <span className="w-7 text-[0.75rem] font-bold tracking-[0.12em] text-content/80">
                         {t(problem.index)}
                       </span>
                       <span className="flex-1 text-[1.0625rem] font-bold">{t(problem.title)}</span>

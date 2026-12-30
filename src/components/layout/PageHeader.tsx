@@ -22,14 +22,10 @@ export function PageHeader({ title, lead, crumbs, children }: PageHeaderProps) {
 
         <div className="mt-8 grid gap-6 lg:mt-10 lg:grid-cols-12 lg:items-end lg:gap-12">
           <div className="lg:col-span-7">
-            <Reveal delay={60}>
-              <h1 className="text-display-lg">{t(title)}</h1>
-            </Reveal>
+            <h1 className="text-display-lg">{t(title)}</h1>
           </div>
           <div className="lg:col-span-5">
-            <Reveal delay={120}>
-              <div className="text-[1.0625rem] leading-relaxed text-content/65">{t(lead)}</div>
-            </Reveal>
+            <div className="text-[1.0625rem] leading-relaxed text-content/65">{t(lead)}</div>
             {children ? <Reveal delay={180}>{t(children)}</Reveal> : null}
           </div>
         </div>

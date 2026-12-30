@@ -97,28 +97,25 @@ export function MethodologySection({ detailed = false, withLink = true }: Method
                     )}
                   />
                   <div
-                    className={cx(
-                      'transition-opacity duration-500 ease-outexpo lg:pt-9',
-                      reached ? 'opacity-100' : 'opacity-45',
-                    )}
+                    className="lg:pt-9"
                   >
-                    <span className="text-[0.75rem] font-bold tracking-[0.14em] text-brand-600">
+                    <span className="text-[0.75rem] font-bold tracking-[0.14em] text-content">
                       {t(stage.order)}
                     </span>
                     <h3 className="mt-3 text-[1.375rem] leading-tight">{t(stage.title)}</h3>
-                    <p className="mt-3 text-[0.9375rem] leading-relaxed text-content/65">
+                    <p className="mt-3 text-[0.9375rem] leading-relaxed text-content/75">
                       {t(stage.definition)}
                     </p>
                     {detailed ? (
                       <>
-                        <p className="mt-3 text-[0.9375rem] leading-relaxed text-content/55">
+                        <p className="mt-3 text-[0.9375rem] leading-relaxed text-content/75">
                           {t(stage.detail)}
                         </p>
                         <ul className="mt-5 space-y-2 border-t border-line/15 pt-4">
                           {stage.deliverables.map((item) => (
                             <li
                               key={item}
-                              className="flex items-start gap-3 text-[0.8125rem] leading-relaxed text-content/60"
+                              className="flex items-start gap-3 text-[0.8125rem] leading-relaxed text-content/75"
                             >
                               <span
                                 aria-hidden="true"
@@ -132,7 +129,7 @@ export function MethodologySection({ detailed = false, withLink = true }: Method
                           <a
                             href={stage.resource.href}
                             onClick={() => track('recurso_metodologia_click', { etapa: stage.id })}
-                            className="group mt-5 inline-flex items-center gap-2 text-[0.8125rem] font-semibold text-brand-600 transition-opacity duration-300 hover:opacity-75"
+                            className="group mt-5 inline-flex items-center gap-2 text-[0.8125rem] font-semibold text-content underline underline-offset-4"
                           >
                             {t(stage.resource.label)}
                             <svg

@@ -30,6 +30,12 @@ const solutionSlugs = [
 ].map((match) => match[1]);
 
 const posts = JSON.parse(readFileSync(resolve(root, 'src/data/blog.json'), 'utf8'));
+// Lightweight list for middleware and listing; never bundle full articles there.
+const blogIndex = posts.map(post => {
+ const text=[post.intro,post.takeaway,...post.sections.flatMap(section=>[section.title,...(section.paragraphs??[]),...(section.bullets??[]),section.formula??'',...(section.table?.rows.flat()??[])])].join(' ');
+ return {slug:post.slug,title:post.title,description:post.description,category:post.category,publishedAt:post.publishedAt,minutes:Math.max(1,Math.ceil(text.split(/\s+/).length/200)),hasVideo:Boolean(post.videoId),...(post.calculator?{toolLabel:'Simulador com memória de cálculo'}:{})};
+});
+writeFileSync(resolve(root,'src/data/blog-index.json'),JSON.stringify(blogIndex)+'\n');
 const topics = JSON.parse(readFileSync(resolve(root, 'src/data/blog-topics.json'), 'utf8'));
 const slugs = new Set(posts.map((post) => post.slug));
 if (slugs.size !== posts.length || posts.some((post) =>

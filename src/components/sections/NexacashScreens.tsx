@@ -81,7 +81,7 @@ export function NexacashScreens() {
               sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1440px) 92vw, 1260px"
               className="select-none object-contain"
               draggable={false}
-              priority={index === 0}
+              loading="lazy"
             />
           </div>
         ))}

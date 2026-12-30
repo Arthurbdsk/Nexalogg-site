@@ -18,7 +18,7 @@ export async function PodcastFeature() {
             <Link href={postPath(podcast)} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
               {t('Ver a entrevista no blog')} <span aria-hidden="true" className="ml-3">→</span>
             </Link>
-            <a href="https://www.instagram.com/reel/DeOxvZszNnw/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-accent underline underline-offset-4">
+            <a href="https://www.instagram.com/reel/DeOxvZszNnw/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-content underline underline-offset-4">
               {t('Ver recorte no Instagram')}
             </a>
           </div>

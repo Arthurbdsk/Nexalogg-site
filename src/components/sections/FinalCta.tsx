@@ -102,11 +102,11 @@ export function FinalCta() {
                 key={step.title}
                 className="group min-h-[11rem] border-b border-ink/25 px-6 py-7 transition-colors duration-300 last:border-b-0 hover:bg-ink hover:text-paper sm:border-b-0 sm:border-r sm:px-8 sm:last:border-r-0"
               >
-                <span className="text-sm font-bold text-ink/55 transition-colors duration-300 group-hover:text-brand-500">
+                <span className="text-sm font-bold text-ink/80 transition-colors duration-300 group-hover:text-brand-500">
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <h3 className="mt-7 text-base font-bold">{t(step.title)}</h3>
-                <p className="mt-2 max-w-sm text-sm leading-6 text-content/70 transition-colors duration-300 group-hover:text-paper/65">
+                <p className="mt-2 max-w-sm text-sm leading-6 text-content/80 transition-colors duration-300 group-hover:text-paper/80">
                   {t(step.description)}
                 </p>
               </li>

@@ -29,8 +29,7 @@ export function Hero() {
         <div className="max-w-[46rem]">
           <h1
             id="hero-titulo"
-            className="text-[clamp(1.875rem,3.25vw,3rem)] font-bold uppercase leading-[1.08] tracking-[-0.02em] motion-safe:animate-rise"
-            style={{ animationDelay: '360ms' }}
+            className="text-[clamp(1.875rem,3.25vw,3rem)] font-bold uppercase leading-[1.08] tracking-[-0.02em]"
           >
             {t('Uma empresa construída')}
             <br />

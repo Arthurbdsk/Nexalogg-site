@@ -42,7 +42,8 @@ export function Logo({ className, markOnly = false, surface = 'auto' }: LogoProp
           alt={t('NEXALLOG. Conectando caminhos, gerando resultados.')}
           width={800}
           height={148}
-          priority
+          sizes="(max-width: 640px) 42vw, 216px"
+          loading="eager"
           className={cx(common, surface === 'auto' && 'brand-logo-light')}
         />
       ) : null}
@@ -52,7 +53,7 @@ export function Logo({ className, markOnly = false, surface = 'auto' }: LogoProp
           alt={t('NEXALLOG. Conectando caminhos, gerando resultados.')}
           width={693}
           height={136}
-          priority
+          sizes="(max-width: 640px) 42vw, 216px"
           className={cx(common, surface === 'auto' && 'brand-logo-dark')}
         />
       ) : null}
@@ -75,7 +76,7 @@ export function NexacashLogo({ className }: { className?: string }) {
         alt={t('')}
         width={1600}
         height={257}
-        priority
+        loading="eager"
         className={cx(common, 'brand-logo-light')}
       />
       <Image
@@ -83,7 +84,6 @@ export function NexacashLogo({ className }: { className?: string }) {
         alt={t('')}
         width={1600}
         height={257}
-        priority
         className={cx(common, 'brand-logo-dark')}
       />
     </span>

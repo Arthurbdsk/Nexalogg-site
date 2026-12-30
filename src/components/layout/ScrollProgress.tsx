@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useScrollState } from '@/hooks/useScrollState';
+import { useEffect, useRef } from 'react';
 
 const canScrollInside = (target: EventTarget | null, deltaY: number) => {
   let element = target instanceof HTMLElement ? target : null;
@@ -26,7 +25,39 @@ const canScrollInside = (target: EventTarget | null, deltaY: number) => {
 
 /** Indicador fino de progresso de leitura, fixo no topo da viewport. */
 export function ScrollProgress() {
-  const { progress } = useScrollState(24, true);
+  const progressRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let frame = 0;
+    let scrollableHeight = 0;
+    const paint = () => {
+      frame = 0;
+      const progress = scrollableHeight > 0
+        ? Math.min(1, Math.max(0, window.scrollY / scrollableHeight))
+        : 0;
+      if (progressRef.current) progressRef.current.style.transform = `scaleX(${progress})`;
+    };
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(paint);
+    };
+    const measure = () => {
+      scrollableHeight = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      schedule();
+    };
+    // Observe content changes, including image loads and client-side navigation,
+    // instead of reading document layout on every scroll event.
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(document.body);
+    measure();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', measure, { passive: true });
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', measure);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
 
   useEffect(() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -125,8 +156,9 @@ export function ScrollProgress() {
       aria-hidden="true"
     >
       <div
+        ref={progressRef}
         className="h-full origin-left bg-brand-500"
-        style={{ transform: `scaleX(${progress})` }}
+        style={{ transform: 'scaleX(0)' }}
       />
     </div>
   );
