@@ -9,6 +9,7 @@ export type BlogSection = {
   bullets?: string[];
   formula?: string;
   sourceIds?: string[];
+  links?: { href: string; label: string; context: string }[];
   table?: { headers: string[]; rows: string[][] };
 };
 export type BlogPost = {

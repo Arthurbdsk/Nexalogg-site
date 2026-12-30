@@ -82,6 +82,13 @@
         ],
         "sourceIds": [
           "ifrs"
+        ],
+        "links": [
+          {
+            "href": "/blog/saldo-minimo-caixa-operacional",
+            "context": "Para transformar a visão financeira em uma regra de reserva, consulte",
+            "label": "como dimensionar o saldo mínimo de caixa"
+          }
         ]
       },
       {
@@ -152,6 +159,13 @@
         ],
         "paragraphs": [
           "O resultado dessa etapa deve ser uma lista de decisões que a empresa consegue executar. A NEXACASH apoia a visibilidade financeira; o Programa D90 conecta o diagnóstico aos ajustes de processo, capacidade e gestão. O trabalho parte de dados conciliados e premissas discutidas com o time."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -251,7 +265,14 @@
           "Em um modelo simplificado no qual tributos e margem incidem sobre a receita, o preço é o custo dividido por um menos a soma dessas taxas. Com custo de R$ 4 mil, tributos hipotéticos de 10% e margem desejada de 15%, o preço estimado seria R$ 5.333,33. As taxas são ilustrativas.",
           "Multiplicar o custo por 1,15 não produz margem de 15% sobre a receita. Verifique também o piso legal aplicável, regime tributário, risco, prazo de pagamento e nível de serviço. Revise a estimativa depois das primeiras viagens para corrigir as premissas da próxima negociação."
         ],
-        "formula": "Preço simplificado = custo do serviço ÷ (1 − tributos sobre receita − margem desejada sobre receita)"
+        "formula": "Preço simplificado = custo do serviço ÷ (1 − tributos sobre receita − margem desejada sobre receita)",
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
+        ]
       }
     ],
     "related": [
@@ -385,6 +406,13 @@
         "paragraphs": [
           "Acompanhe a participação dos maiores clientes e o que acontece com a estrutura se um deles sair. Uma carteira concentrada pode deixar ativos e pessoas sem utilização. Simule uma redução de volume antes que ela aconteça.",
           "Compare períodos equivalentes e registre sazonalidade, eventos extraordinários e mudanças de escopo. Um mês isolado orienta uma investigação, mas não prova que o cliente é estruturalmente ruim. Depois de cada ajuste, volte ao resultado realizado e verifique o efeito."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -519,6 +547,13 @@
         "paragraphs": [
           "Organize uma projeção semanal com saldo inicial, recebimentos esperados, pagamentos comprometidos e saldo final. Diferencie valores confirmados de estimativas. Teste o atraso de clientes relevantes e a queda de volume com manutenção dos custos fixos.",
           "Ao identificar uma semana de insuficiência, o gestor ganha tempo para cobrar pendências, negociar prazo, rever desembolsos e discutir financiamento. Atualize a projeção com o realizado e explique o desvio para melhorar as premissas."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -559,6 +594,13 @@
         ],
         "sourceIds": [
           "scor"
+        ],
+        "links": [
+          {
+            "href": "/blog/dicionario-indicadores-logisticos",
+            "context": "Antes de comparar painéis, prepare",
+            "label": "um dicionário de indicadores"
+          }
         ]
       },
       {
@@ -646,6 +688,13 @@
           "Quem executará a ação e até quando?",
           "Qual medida demonstra que a ação funcionou?",
           "Qual efeito colateral precisa ser acompanhado?"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -756,6 +805,13 @@
           "Defina responsável, prazo e critério de conclusão.",
           "Verifique segurança e nível de serviço.",
           "Transfira o acompanhamento para a rotina de gestão."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -866,6 +922,13 @@
         ],
         "paragraphs": [
           "O simulador estima somente o custo variável da distância informada. Ele não inclui receita adicional, custos fixos ou mudança de jornada. A economia depende de os quilômetros serem realmente eliminados e de o custo unitário representar despesas que variam com a distância."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -943,7 +1006,14 @@
               "Divergência, atraso ou pagamento não identificado"
             ]
           ]
-        }
+        },
+        "links": [
+          {
+            "href": "/blog/pedidos-entregues-nao-faturados",
+            "context": "Para localizar serviços concluídos que ainda não viraram cobrança, veja",
+            "label": "a fila de entregues e não faturados"
+          }
+        ]
       },
       {
         "id": "indicadores",
@@ -989,6 +1059,13 @@
         ],
         "paragraphs": [
           "A ferramenta desta página simula o intervalo entre entrega e recebimento e seu efeito financeiro aproximado. Ela não calcula o DSO da APQC e não deduz crédito de fornecedores. Use uma projeção de caixa por data para avaliar a necessidade real de financiamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -1096,6 +1173,13 @@
         ],
         "paragraphs": [
           "Contribuição nula ou negativa impede calcular um equilíbrio finito neste modelo. A ferramenta sinaliza essa condição. O resultado estimado também não substitui a projeção de caixa, que acompanha datas de recebimento e pagamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -1138,6 +1222,13 @@
         ],
         "sourceIds": [
           "cima"
+        ],
+        "links": [
+          {
+            "href": "/blog/auditoria-fatura-frete",
+            "context": "Para confrontar a cobrança com o serviço documentado, use",
+            "label": "a análise de auditoria da fatura de frete"
+          }
         ]
       },
       {
@@ -1211,6 +1302,13 @@
           "Discuta o escopo com operação e comercial.",
           "Teste a mudança em um contrato.",
           "Confira custo, margem e qualidade após a execução."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -1329,6 +1427,13 @@
           "Testar saída total e redução parcial de volume.",
           "Projetar obrigações e recebimentos por data.",
           "Definir ações antes do vencimento ou renovação do contrato."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -1576,6 +1681,13 @@
           "Separar ações aprovadas de alternativas ainda em negociação.",
           "Registrar por que o realizado diferiu do previsto.",
           "Acompanhar se a decisão tomada alterou o caixa esperado."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -1628,6 +1740,13 @@
         ],
         "sourceIds": [
           "reconciliation"
+        ],
+        "links": [
+          {
+            "href": "/blog/pagamentos-duplicados-prevencao",
+            "context": "Quando a diferença indica duas saídas para a mesma obrigação, examine",
+            "label": "a prevenção de pagamentos duplicados"
+          }
         ]
       },
       {
@@ -1719,6 +1838,13 @@
         ],
         "paragraphs": [
           "A utilidade da conciliação aparece no restante da gestão: cobrança conhece o saldo real do cliente, contas a pagar evita duplicidade e a projeção parte de uma abertura confiável. Sem essa base, um painel pode apresentar números precisos na forma e frágeis no conteúdo."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -1853,6 +1979,13 @@
         "paragraphs": [
           "Depois da entrada, acompanhe mobilização, produtividade, prazo documental, receita e pagamentos. Uma diferença de volume ou rendimento muda a necessidade de caixa e pode exigir correção da operação. Não espere o trimestre fechar para descobrir que a premissa de implantação estava errada.",
           "A projeção de 13 semanas ajuda a acompanhar esse caminho. O diagnóstico D90 complementa a leitura quando o desvio exige reorganizar processos, capacidade ou responsabilidades. A solução depende da causa encontrada, não apenas de conseguir mais prazo no banco."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -1972,6 +2105,13 @@
         "paragraphs": [
           "Preencha distância, rendimento, preço base, preço de cenário e receita líquida do mesmo período. A ferramenta mostra os custos comparáveis, a diferença e sua proporção na receita. Uma redução do preço pode produzir diferença negativa, mantendo as mesmas premissas.",
           "Baixe a memória do cálculo para levar as entradas e limitações à reunião. O resultado é uma simulação gerencial, sem dados de mercado carregados automaticamente. Revise a base depois da negociação e compare-a com consumo e valores realizados."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -2107,6 +2247,13 @@
         ],
         "paragraphs": [
           "Use a ferramenta para preparar a discussão, exporte a memória e confira as premissas com comercial, financeiro e operação. Em quantidades indivisíveis, arredonde a necessidade calculada para cima. Uma proposta bem documentada permite revisar o acordo quando a realidade não acompanha o volume ou o custo prometido."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -2210,6 +2357,13 @@
         "paragraphs": [
           "Para acompanhar a rotina, observe saldo vencido, envelhecimento da carteira, promessas cumpridas e reincidência de pendências. Uma queda do vencido pode resultar de recebimento, mas também de baixa ou renegociação. A movimentação precisa estar explicada.",
           "Leve as causas recorrentes de volta ao processo. Se a mesma documentação trava o recebimento de vários clientes, a correção deve acontecer na entrega e no faturamento. O objetivo é reduzir a necessidade de cobrar o mesmo problema todos os meses."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -2252,6 +2406,13 @@
         ],
         "sourceIds": [
           "acca"
+        ],
+        "links": [
+          {
+            "href": "/blog/aging-fornecedores-vencimentos",
+            "context": "Antes de negociar os prazos, organize",
+            "label": "as obrigações por vencimento e situação"
+          }
         ]
       },
       {
@@ -2308,6 +2469,13 @@
         ],
         "paragraphs": [
           "Uma negociação útil tem escopo e acompanhamento. Alongar prazo de forma acordada é diferente de simplesmente deixar um título vencer. O calendário deve orientar uma conversa antecipada com o fornecedor e uma revisão das condições comerciais que geram o desequilíbrio."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -2410,6 +2578,13 @@
         ],
         "paragraphs": [
           "O menor gasto com oficina em um mês pode esconder uma intervenção adiada. Da mesma forma, um mês de manutenção programada mais alta pode preservar disponibilidade futura. Avalie o histórico e o serviço entregue, sem prometer um percentual de economia que os dados da frota não demonstraram."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -2516,6 +2691,13 @@
         ],
         "sourceIds": [
           "scor"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -2620,6 +2802,13 @@
         ],
         "paragraphs": [
           "Use a ferramenta para uma primeira comparação em uma faixa de atividade coerente. O CSV guarda as premissas e permite levar a leitura à reunião de resultado. Se o volume adicional mudou a estrutura, refaça a base antes de avaliar o desempenho da equipe."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -2716,6 +2905,13 @@
           "Próxima viagem preservada ou alternativa precificada.",
           "Prazo de recebimento e documentação definidos.",
           "Conferência posterior da contribuição e do horário efetivo."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -2808,6 +3004,13 @@
           "Medir o mesmo grupo antes e depois da mudança.",
           "Conferir atendimento e custo, além do tempo.",
           "Manter a ação somente se a melhoria se sustentar."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -2904,6 +3107,13 @@
           "Registrar o motivo de espaço não aproveitável.",
           "Rever equipamento e consolidação por perfil.",
           "Atualizar a base quando a embalagem mudar."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3004,6 +3214,13 @@
           "Definir tratamento de exceções com responsáveis.",
           "Acompanhar entregas previstas e pendentes.",
           "Revisar as causas dos desvios após a execução."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3105,6 +3322,13 @@
           "Custos adicionais sem dupla contagem.",
           "Tratamento comercial e financeiro acompanhado.",
           "Data de conclusão e causa devolvida ao processo responsável."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3201,6 +3425,13 @@
           "Definir a mudança e seu responsável.",
           "Comparar a recorrência no mesmo perfil de serviço.",
           "Atualizar o procedimento e o treinamento quando a solução funcionar."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3301,6 +3532,13 @@
           "Tratar recorrências com responsável e prazo.",
           "Evitar dependência sem alternativa de capacidade.",
           "Revisar o resultado com operação e contratação."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3402,6 +3640,13 @@
           "Sensibilidade ao volume e à indisponibilidade.",
           "Capacidade alternativa confirmada.",
           "Plano de transição e revisão do resultado."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -3502,6 +3747,13 @@
           "Conferir efeitos do financiamento no caixa.",
           "Rever as premissas de saída quando necessário.",
           "Explicar os desvios antes de repetir a próxima aquisição."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -3603,6 +3855,13 @@
           "Revisar inconsistências de quilometragem.",
           "Apurar causas de retirada precoce.",
           "Comparar resultados somente em bases equivalentes."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -3700,6 +3959,13 @@
           "Consumo e prazo de reposição observados.",
           "Criticidade e alternativa aprovada.",
           "Data da última revisão dos parâmetros."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3797,6 +4063,13 @@
           "Causas de exceção com responsável pela correção.",
           "Perfil dos pedidos usado na comparação.",
           "Efeito da mudança após treinamento e estabilização."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3894,6 +4167,13 @@
           "Causa investigada quando relevante.",
           "Correção atribuída ao processo responsável.",
           "Recontagem ou verificação posterior da eficácia."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -3995,6 +4275,13 @@
           "Registrar a versão aprovada do indicador.",
           "Manter a base e as exclusões consultáveis.",
           "Repetir a conferência após mudanças de processo."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -4034,6 +4321,13 @@
           "Descreva demanda, origem, destino, perfil de carga, janela e exigências de informação. Relacione o que foi vendido aos recursos, aos cadastros e aos procedimentos que permitirão executar o combinado.",
           "Operação, atendimento, tecnologia, comercial e financeiro precisam conhecer os pontos de passagem. Uma etiqueta correta não encerra o teste se o comprovante de entrega não retorna ou se a condição de faturamento não está cadastrada.",
           "Registre também despesas de implantação, prazo até o primeiro recebimento e recursos que continuam sendo exigidos após o início. A liberação operacional deve conversar com a leitura de caixa já preparada para a entrada do contrato."
+        ],
+        "links": [
+          {
+            "href": "/blog/ramp-up-contrato-logistico-custos",
+            "context": "Antes de aprovar os recursos iniciais, detalhe",
+            "label": "a curva de entrada do contrato"
+          }
         ]
       },
       {
@@ -4096,6 +4390,13 @@
           "Documentação e faturamento validados.",
           "Pendências com prazo e condição de tratamento.",
           "Primeiros resultados comparados ao cenário aprovado."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -4197,6 +4498,13 @@
           "Totais conferem na mesma janela.",
           "A situação final permite a etapa seguinte.",
           "Responsáveis conhecem a rotina de exceção."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -4298,6 +4606,13 @@
           "Testar uma amostra de registros com as áreas.",
           "Conferir relatórios e custos compartilhados.",
           "Revisar exceções antes do fechamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -4399,6 +4714,13 @@
           "Projeção ajustada nas semanas futuras.",
           "Alternativas comparadas no mesmo prazo.",
           "Custo e utilização conferidos após a contratação."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -4500,6 +4822,13 @@
           "Ajustes posteriores com justificativa.",
           "Ações retomadas na reunião seguinte.",
           "Indicadores de qualidade e prazo acompanhados."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -4601,6 +4930,13 @@
           "Cenário menos favorável analisado.",
           "Fluxo financeiro separado de ganhos não monetizados.",
           "Conferência após a entrada com a mesma base da aprovação."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -4690,6 +5026,13 @@
         "paragraphs": [
           "Compare meses com o mesmo critério e mostre os ajustes fora do indicador principal. Uma recuperação de margem sustentada por preço, ocupação ou redução de retrabalho deve aparecer na operação. Transferir uma despesa entre classificações apenas muda a apresentação.",
           "Na reunião de fechamento, peça uma explicação para cada diferença relevante entre EBITDA e caixa. A resposta deve identificar a conta, o responsável e a expectativa de realização. Isso torna o indicador uma porta de entrada para a decisão, sem transformá-lo em uma promessa de dinheiro disponível."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -4780,6 +5123,13 @@
         "paragraphs": [
           "Quando a análise aponta aperto, avalie prazo, carência, amortização e custo total em conjunto. Uma parcela menor pode significar custo maior ou saldo elevado no final. Compare propostas pelo fluxo completo e preserve a capacidade de executar o serviço que gera os recebimentos.",
           "Mantenha uma ficha por contrato com saldo, vencimentos, indexador, garantias e responsável. Recalcule a cobertura quando um contrato relevante entra ou sai da carteira. A decisão de assumir dívida deve caber no cenário operacional e nas regras específicas do financiamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -4869,6 +5219,13 @@
         "paragraphs": [
           "Publique a metodologia antes do fechamento, com contas incluídas, bases, frequência e responsável pela atualização. Mudanças devem vir acompanhadas de uma reconciliação que mostre o efeito no resultado. Se possível, reapresente o período comparativo pela mesma regra para preservar a leitura.",
           "Na avaliação do gestor local, mostre custos controláveis e despesas distribuídas em linhas distintas. Para decidir sobre abrir, manter ou encerrar uma unidade, projete o que efetivamente muda no caixa. Uma despesa rateada pode continuar existindo na matriz mesmo depois de fechar a filial."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -4959,6 +5316,13 @@
         "paragraphs": [
           "Escolha poucos clientes com perfis diferentes e teste se o modelo explica o esforço observado. Confira os totais com a contabilidade e discuta o resultado com os responsáveis pela execução. Quando a conta contradiz a operação, investigue a base antes de alterar o preço.",
           "Registre origem dos custos, unidade, volume e premissas de capacidade. Revise o modelo quando mudar o processo, a automação ou o escopo contratual. Um ABC mantido apenas para produzir relatórios perde utilidade; a informação precisa orientar escolhas concretas sobre atendimento e rentabilidade."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -5049,6 +5413,13 @@
         "paragraphs": [
           "Depois de explicar a receita, confronte os efeitos com os recursos exigidos. Mais entregas podem consumir outro veículo; um mix com mais urgências pode elevar espera e reentrega. Crescimento que exige estrutura adicional merece uma projeção própria de contribuição e desembolso.",
           "Use a ponte na conversa entre comercial, operação e financeiro. Cada efeito deve apontar para uma ação verificável: revisar tarifa, recuperar volume, ajustar escopo ou preparar capacidade. O objetivo é explicar a qualidade do crescimento, com o mesmo total que aparece no fechamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -5138,6 +5509,13 @@
         "paragraphs": [
           "Após a negociação, valide a tabela carregada no sistema, as exceções e a primeira cobrança. Um percentual aprovado que não chega aos documentos não recupera margem. Faça uma amostra por serviço e confira a data de início, sem misturar efeitos retroativos com a tarifa recorrente.",
           "Acompanhe contribuição, volume e ocorrências nas semanas seguintes. A perda de uma carga pode mudar a ocupação da rota e afetar o restante da carteira. O resultado da negociação deve ser medido pelo efeito econômico completo, e não apenas pelo percentual registrado em ata."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -5179,6 +5557,13 @@
         ],
         "sourceIds": [
           "preco"
+        ],
+        "links": [
+          {
+            "href": "/blog/contrato-dedicado-capacidade-ociosidade",
+            "context": "Quando o acordo reserva recursos exclusivos, avalie",
+            "label": "a ociosidade de contratos dedicados"
+          }
         ]
       },
       {
@@ -5231,6 +5616,13 @@
         "paragraphs": [
           "Simule um mês de baixo volume, um mês típico e um período de pico. Compare receita, recursos necessários e contribuição em cada cenário. Se a proposta só funciona na média, ela pode transferir todo o risco de variação para a empresa que mantém a estrutura.",
           "Depois da implantação, confronte cobrança e operação com a mesma base de contagem. Informe ao cliente o consumo acumulado antes do fechamento, principalmente quando houver excedente. A previsibilidade comercial depende de um registro que as duas partes reconheçam, sem surpresas na fatura."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -5321,6 +5713,13 @@
         "paragraphs": [
           "Defina quem pode autorizar o desconto, como registrar o motivo e qual informação precisa acompanhar a decisão. Evite que cada negociação crie uma prática permanente sem avaliação. Uma concessão pontual pode virar expectativa do cliente no próximo fechamento.",
           "Após o pagamento, confira o valor creditado e encerre o título corretamente, preservando a diferença na classificação adequada. Mantenha a operação na projeção de caixa para comparar o cenário realizado com o planejado. O benefício só existe quando o recebimento ocorre nas condições utilizadas na análise."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -5387,6 +5786,13 @@
         "paragraphs": [
           "Projetos mutuamente exclusivos podem apresentar classificações diferentes por VPL e TIR, especialmente quando têm escalas ou calendários distintos. Fluxos que mudam de sinal várias vezes também podem produzir uma TIR ambígua. Nesses casos, examine os fluxos e o VPL com a equipe financeira, em vez de escolher a maior taxa isolada.",
           "Registre o responsável por cada premissa e acompanhe implantação, utilização e benefícios após a aprovação. Uma projeção pode ser financeiramente atraente e operacionalmente inviável. A análise deve terminar com condições de execução e pontos de revisão, além do indicador calculado."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -5476,6 +5882,13 @@
         "paragraphs": [
           "Antes da escolha, avalie renegociar escopo, compartilhar área, alterar frequência ou reduzir a estrutura. A alternativa de manter não precisa repetir o funcionamento atual se houver uma mudança executável. Porém, uma economia sem responsável, prazo e condição não deve ser tratada como certa.",
           "Apresente cenários em fluxo de caixa, resultado e nível de serviço. Depois da decisão, acompanhe se receita, custos e prazos ocorreram como projetado. A melhor justificativa para mudar a rede é uma comparação transparente de alternativas, e não apenas a eliminação de uma linha negativa do relatório."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -5565,6 +5978,13 @@
         "paragraphs": [
           "Selecione um conjunto de destinos com frequência e identificação adequadas. Registre hora de chegada, início e fim de tratamento, saída e motivo de perda de conexão. Compare a condição anterior com o piloto usando volume e perfil equivalentes.",
           "Só amplie quando a equipe conseguir resolver exceções e preservar a promessa ao cliente. Acompanhe permanência, conexões cumpridas, danos e custo por volume. Uma operação rápida no dia sem ocorrências ainda não demonstra que o modelo suporta a variabilidade da rede."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -5658,6 +6078,13 @@
         "paragraphs": [
           "Teste uma área e compare distância, tempo de ciclo, erros e reposições, mantendo o perfil de pedidos visível. Se houve volume menor ou equipe mais experiente no teste, registre essa diferença. Uma taxa de linhas por hora isolada pode atribuir ao layout um efeito de composição.",
           "Reveja o slotting quando mudar a carteira, o mix ou a sazonalidade. A posição adequada não é permanente. Mantenha critérios de revisão e um responsável por executar as alterações sem criar divergências. O ganho precisa se repetir na operação, e não apenas aparecer no primeiro desenho."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -5747,6 +6174,13 @@
         "paragraphs": [
           "Confira se a correção foi autorizada e se o sistema preservou o histórico. Não apague o recebimento original para esconder a divergência. Ajustes devem permitir entender o que mudou, quem aprovou e qual documento ou evidência fundamentou a decisão.",
           "Use as ocorrências para atuar na origem: fornecedor, cadastro, transporte ou método de conferência. Meça divergências por perfil de carga e tempo para liberação. Reduzir o tempo de descarga enquanto aumenta o estoque bloqueado não representa uma melhora completa do recebimento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -5840,6 +6274,13 @@
         "paragraphs": [
           "Meça erro por pedido, reclamações confirmadas, reembalagem e tempo entre separação e embarque. Diferencie erro criado no packing de erro apenas detectado ali. Caso contrário, a equipe que encontra a divergência aparece como responsável por um problema produzido antes.",
           "Teste mudanças em um perfil controlado e verifique se o ritmo é sustentável no pico. Um processo que funciona apenas com supervisão permanente ainda depende de uma condição especial. O padrão deve permitir que a equipe execute, identifique desvios e interrompa o fluxo quando necessário."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -5933,6 +6374,13 @@
         "paragraphs": [
           "Registre os momentos de chegada, chamada, início, fim e liberação. Separe espera no pátio de trabalho na doca. Se o veículo passa muito tempo parado antes de iniciar, uma melhoria documental ou de sequenciamento pode ter mais efeito do que aumentar a velocidade de descarga.",
           "Revise os perfis conforme o mix muda e acompanhe os dias de maior concentração. A agenda deve mostrar conflitos e apoiar decisões, não servir apenas para registrar pedidos de horário. Sua qualidade aparece na previsibilidade do fluxo completo e no cumprimento dos próximos compromissos."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6023,6 +6471,13 @@
         "paragraphs": [
           "Escolha uma mudança de frequência, agrupamento ou preparação e compare dias equivalentes. Registre volume, densidade, tempo e motivos de insucesso. Se um período tem pedidos maiores ou menos restrições, ajuste a interpretação antes de atribuir toda diferença ao novo desenho.",
           "Use a leitura para revisar tarifa, capacidade e promessa de prazo. A última milha precisa de uma segmentação que o comercial consiga explicar e a operação consiga executar. O ganho sustentável aparece quando a entrega fica previsível e a contribuição acompanha o esforço de cada região."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -6116,6 +6571,13 @@
         "paragraphs": [
           "Teste um conjunto estável de origens e registre horário previsto e realizado, carga coletada e tempo em cada ponto. Observe se a variabilidade de uma origem afeta todas as outras. Os resultados devem incluir coletas extras, pendências e efeitos na produção ou no abastecimento do destino.",
           "Reveja o desenho quando mudar o mix, a frequência ou o volume. Uma rota que funcionava com pequenos lotes pode deixar de ser a melhor alternativa quando uma origem passa a preencher um veículo. O método precisa responder ao fluxo atual, preservando a comparação econômica e operacional."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6210,6 +6672,13 @@
         "paragraphs": [
           "Identifique o que ocorre se o hub ficar indisponível por um turno ou um dia. Defina rotas alternativas, critérios de prioridade e capacidade de absorção em outros locais. Uma alternativa apenas desenhada, sem parceiro ou recurso disponível, ainda não é uma contingência executável.",
           "Acompanhe custo por fluxo, conexão cumprida, permanência e ocorrências após qualquer mudança. Evite celebrar ocupação maior enquanto o prazo final piora. A rede deve ser revista quando a carteira e os horários mudam, preservando uma comparação comum entre custo, serviço e continuidade."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6303,6 +6772,13 @@
         "paragraphs": [
           "Escolha a fila que mais compromete o serviço e investigue sua causa. Falta de documento, agrupamento de lotes e indisponibilidade de veículo exigem ações diferentes. Uma cobrança genérica por rapidez não resolve uma dependência que a equipe não controla.",
           "Teste a mudança em um fluxo e observe o lead time total, a qualidade e o custo. Reduzir uma etapa enquanto aumenta a fila seguinte não melhora o atendimento final. O indicador deve orientar a coordenação entre equipes e mostrar se a promessa ficou mais previsível."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6393,6 +6869,13 @@
         "paragraphs": [
           "Acompanhe reentrega, correção documental, atendimento e perda de faturamento associados aos pedidos com falha. Nem todo caso tem o mesmo impacto. Um erro pouco frequente pode consumir muito esforço ou afetar um cliente crítico e merecer prioridade específica.",
           "Depois de implantar uma barreira, confira se o indicador melhorou sem reduzir o rigor do registro. Mantenha a mesma definição nos períodos comparados. O objetivo é aumentar a proporção de pedidos resolvidos de primeira, com a qualidade que sustenta o relacionamento e o recebimento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6486,6 +6969,13 @@
         "paragraphs": [
           "Acompanhe ruptura, excesso, obsolescência e capital comprometido por item ou família. Compare o resultado com a hipótese que justificou a proteção. Se o estoque aumenta sem melhora do serviço, investigue localização, cadastro, priorização e bloqueios antes de repetir a compra.",
           "Faça ajustes graduais em grupos controlados e registre a regra aplicada. O planejamento precisa equilibrar disponibilidade e caixa, sem usar o estoque para esconder problemas permanentes de fornecedor ou de informação. A proteção funciona quando sua contribuição para o serviço pode ser observada."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6580,6 +7070,13 @@
         "paragraphs": [
           "Quando o resultado parece incompatível com a prática, investigue os dados. Pode existir um custo por pedido superestimado, um prazo ignorado ou uma demanda que mudou de patamar. Ajustar a fórmula até reproduzir o lote atual elimina a utilidade da análise.",
           "Acompanhe estoque médio, frequência, falta e custo realizado após a mudança. Recalcule quando o processo ou a carteira mudar. O melhor uso do lote econômico é tornar explícito o equilíbrio entre escolhas e permitir uma comparação consistente das alternativas viáveis."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/custos-e-precificacao",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Custos e precificação no transporte"
+          }
         ]
       }
     ],
@@ -6670,6 +7167,13 @@
         "paragraphs": [
           "Compare o método com uma referência coerente, como o mesmo dia da semana anterior quando isso fizer sentido. Separe eventos conhecidos, mudança de carteira e falha de dados. Uma explicação só é útil se puder melhorar a próxima decisão, não apenas justificar o desvio já ocorrido.",
           "Inclua comercial e operação na revisão dos maiores erros. Mantenha a previsão original, a revisão e o motivo de mudança. O processo melhora quando as informações novas chegam antes do compromisso de capacidade e quando os responsáveis aprendem com os mesmos critérios de avaliação."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6759,6 +7263,13 @@
         "paragraphs": [
           "Mantenha uma versão aprovada e um registro de exceções. Se uma premissa muda, mostre seu impacto e quem precisa decidir. Uma revisão semanal pode tratar desvios próximos, enquanto o ciclo de planejamento examina mudanças maiores. A frequência deve acompanhar a velocidade do negócio.",
           "Meça aderência de volume, disponibilidade, serviço e efeito financeiro. Evite criar uma reunião longa apenas para apresentar indicadores já conhecidos. O processo vale quando reduz compromissos incompatíveis e permite agir antes de faltar recurso, capacidade ou dinheiro."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6852,6 +7363,13 @@
         "paragraphs": [
           "Durante o pico, acompanhe o saldo de trabalho a concluir e não apenas o que já saiu. Uma produção alta pode coexistir com um atraso crescente. Separe pedidos próximos de vencer e trate restrições com os responsáveis, sem estimular atalhos que comprometam a integridade da carga.",
           "Ao final, compare volume, custo, produtividade e ocorrências com o plano. Registre o que era premissa e o que foi aprendido. O histórico útil para o próximo ciclo inclui o esforço das exceções, as horas de preparação e a capacidade que realmente ficou disponível."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -6941,6 +7459,13 @@
         "paragraphs": [
           "Escolha uma família crítica e reconstrua pedidos recentes com evidências. Se o atraso está na aprovação, reveja a alçada e a informação exigida. Se está no fornecedor, discuta capacidade e compromisso. Se está na liberação, examine fila, cadastro e recursos disponíveis.",
           "Atualize os parâmetros de planejamento com critério e acompanhe o efeito em falta, estoque e urgência. A medição não deve apenas justificar uma compra antecipada. Ela precisa mostrar onde reduzir variabilidade e como sustentar a disponibilidade com menos improvisação."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -7034,6 +7559,13 @@
         "paragraphs": [
           "Mantenha o histórico da classificação e compare a política com falta, excesso e capital comprometido. Se a demanda muda depois de um contrato novo, o grupo antigo pode deixar de representar o item. A revisão deve acontecer por evento relevante e em uma frequência definida.",
           "Investigue também dados distorcidos por uma compra extraordinária, uma baixa concentrada ou saldo incorreto. A classificação não corrige a base. O ganho aparece quando a empresa usa a segmentação para fazer escolhas mais adequadas e consegue medir o efeito sobre serviço e dinheiro."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -7127,6 +7659,13 @@
         "paragraphs": [
           "Acompanhe saldo por faixa de validade, demanda prevista e restrições de cliente. Material próximo do limite pode exigir uma decisão comercial ou de destino, dentro das condições técnicas aplicáveis. Mover o estoque para outra área não resolve o risco econômico.",
           "Use inventários direcionados para conferir lotes e datas, além de quantidades. Quando houver perda, investigue cadastro, compra, seleção e bloqueio. A regra de saída é apenas uma parte da proteção; o fluxo completo precisa impedir que informação incorreta produza uma escolha inadequada."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -7220,6 +7759,13 @@
         "paragraphs": [
           "Acompanhe leituras com sucesso, unidades sem vínculo, divergências de conteúdo e tempo para localizar uma carga. Esses resultados mostram se a identificação está resolvendo o problema. O número de etiquetas impressas não demonstra rastreabilidade nem redução de retrabalho.",
           "Comece por um fluxo com origem, destino e responsabilidade definidos. Amplie depois de validar o intercâmbio de informação e o tratamento de exceções. A identificação deve fazer parte do processo operacional e dos acordos com os parceiros, sem depender de uma pessoa para interpretar cada código."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -7313,6 +7859,13 @@
         "paragraphs": [
           "Escolha um caso, como localizar a última custódia conhecida ou confirmar o conteúdo de um embarque. Modele os eventos necessários com os parceiros e teste cenários de exceção. Defina também acesso, retenção e responsabilidade sobre os dados compartilhados.",
           "Meça tempo para responder à pergunta, cobertura dos eventos e inconsistências encontradas. Uma integração só melhora a visibilidade quando a informação pode ser interpretada e usada. O objetivo não é apenas cumprir um formato, mas reduzir a incerteza sobre o fluxo real."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -7406,6 +7959,13 @@
         "paragraphs": [
           "Se surgir dúvida antes da execução, suspenda a alteração e acione os responsáveis. Se o pagamento já ocorreu, contate imediatamente a instituição financeira e siga o procedimento de incidente da empresa. Preserve mensagens, autorizações e registros para permitir a apuração.",
           "Treine o time com situações simuladas e revise exceções frequentes. O objetivo é impedir que a pressão do vencimento elimine a verificação. Um fluxo curto e claro tende a funcionar melhor do que uma política extensa que ninguém consegue aplicar no fechamento."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -7499,6 +8059,13 @@
         "paragraphs": [
           "Defina substitutos e acessos temporários com prazo. A ausência de uma pessoa não deve obrigar a compartilhar senha ou liberar poderes permanentes. Revise os acessos depois de mudanças de função e registre as exceções autorizadas durante a substituição.",
           "Teste o processo com uma transação recente e verifique se é possível reconstruir cada decisão. Se faltam documentos ou autoria, ajuste o fluxo antes de aumentar a burocracia. O controle eficaz permite trabalhar e, ao mesmo tempo, deixa rastros suficientes para detectar e corrigir desvios."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -7596,6 +8163,13 @@
         "paragraphs": [
           "Defina categorias permitidas, limites, aprovação e tratamento de uso indevido com os responsáveis da empresa. O controle não deve depender apenas do limite total do cartão. Um gasto pequeno fora da finalidade pode exigir a mesma investigação de um valor maior sem documento.",
           "Acompanhe transações pendentes, tempo de prestação de contas, estornos e despesas por natureza. Use a automação para sugerir classificações, mantendo revisão das exceções. O fechamento melhora quando a equipe consegue explicar a compra e rastrear sua liquidação sem refazer toda a história no mês seguinte."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -7689,6 +8263,13 @@
         "paragraphs": [
           "Defina prazo de resposta, substituto e escalonamento. Uma política que concentra tudo em alguém indisponível incentiva atalhos. Acompanhe pedidos devolvidos por informação incompleta e aprovações que chegam depois do vencimento, separando falha de preparação de demora na decisão.",
           "Revise as exceções para melhorar o fluxo, não para transformá-las em regra. Se a mesma urgência se repete toda semana, investigue planejamento e cadastro. O controle deve reduzir improvisação e permitir que a operação siga com compromissos autorizados antes de o dinheiro sair."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -7782,6 +8363,13 @@
         "paragraphs": [
           "Use devoluções de cadastro, reprocessamento, falhas de integração e correções de fatura para priorizar a base. Escolha um grupo crítico e estabeleça critérios de aceite. Uma campanha para preencher todos os campos pode consumir esforço sem reduzir os erros que afetam o serviço.",
           "Meça reincidência, tempo de correção e transações impactadas. Depois de resolver a base, ajuste o controle de entrada para evitar que o problema volte. Cadastro confiável não depende de uma limpeza ocasional; depende de um processo que mantém a informação coerente ao longo do uso."
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -7843,6 +8431,13 @@
           "Cópias protegidas contra alteração indevida",
           "Teste de recuperação com evidências",
           "Procedimento para reconciliar o intervalo perdido"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -7903,6 +8498,13 @@
           "Revisão após mudanças de responsabilidade",
           "Prazo para acessos temporários",
           "Histórico de alterações preservado"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -7963,6 +8565,13 @@
           "Integrações e migração incluídas",
           "Custo completo no mesmo horizonte",
           "Responsáveis por implantação e aceite"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -8023,6 +8632,13 @@
           "Etiquetas e equipamentos testados",
           "Exceções com responsável",
           "Critérios de liberação e retomada definidos"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/sistemas-e-dados",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Sistemas e dados na logística"
+          }
         ]
       }
     ],
@@ -8083,6 +8699,13 @@
           "Hipótese e ação registradas",
           "Responsável pelo tratamento",
           "Verificação do resultado após a mudança"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8143,6 +8766,13 @@
           "Fatores e versões identificados",
           "Critério de alocação documentado",
           "Total e intensidade interpretados juntos"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8203,6 +8833,13 @@
           "Orientação adequada ao veículo",
           "Segurança acompanhada junto ao consumo",
           "Revisão após período de prática"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8263,6 +8900,13 @@
           "Dados locais de custo e utilização",
           "Cenários de disponibilidade e energia",
           "Teste operacional antes da expansão"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8323,6 +8967,13 @@
           "Tempo de retorno acompanhado",
           "Perdas e reparos registrados",
           "Custo por uso efetivamente realizado"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8383,6 +9034,13 @@
           "Critérios de prioridade claros",
           "Responsável pelo acionamento",
           "Teste e revisão do plano"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8423,6 +9081,13 @@
         ],
         "sourceIds": [
           "referencia"
+        ],
+        "links": [
+          {
+            "href": "/blog/folha-verificacao-ocorrencias-logistica",
+            "context": "Para obter uma base consistente para o gráfico, monte",
+            "label": "uma folha de verificação de ocorrências"
+          }
         ]
       },
       {
@@ -8443,6 +9108,13 @@
           "Sobreposição tratada",
           "Impacto e criticidade considerados",
           "Investigação após a priorização"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8503,6 +9175,13 @@
           "Fluxo observado no local",
           "Causas alternativas examinadas",
           "Contramedida e verificação definidas"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8563,6 +9242,13 @@
           "Teste com responsável e prazo",
           "Resultado comparado em condições conhecidas",
           "Padrão atualizado após a verificação"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8623,6 +9309,13 @@
           "Prática observada com critérios",
           "Exceções e escalonamento conhecidos",
           "Matriz revisada após mudanças"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8663,6 +9356,13 @@
         ],
         "sourceIds": [
           "referencia"
+        ],
+        "links": [
+          {
+            "href": "/blog/passagem-turno-logistica-pendencias",
+            "context": "Para preservar as decisões entre equipes, organize",
+            "label": "a passagem de turno"
+          }
         ]
       },
       {
@@ -8683,6 +9383,13 @@
           "Responsável e prazo por ação",
           "Escalonamento para restrições",
           "Revisão das pendências anteriores"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -8703,14 +9410,14 @@
     "description": "Uma fatura pode seguir a tabela correta e cobrar uma ocorrência que não aconteceu.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "Uma fatura pode seguir a tabela correta e cobrar uma ocorrência que não aconteceu. A auditoria precisa confrontar o serviço executado com as condições contratadas, sem depender apenas do total apresentado pelo transportador.",
     "takeaway": "Comece pelos tipos de divergência de maior impacto.",
     "sources": [
       {
-        "id": "metodo",
-        "name": "BDC: planejamento de fluxo de caixa",
-        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+        "id": "controle",
+        "name": "The Open University: atividades de controle e registros",
+        "url": "https://www.open.edu/openlearn/money-business/corporate-fraud-and-criminal-behaviour/content-section-11"
       }
     ],
     "sections": [
@@ -8719,6 +9426,9 @@
         "title": "O que precisa ficar definido",
         "paragraphs": [
           "Concilie documento de transporte, tabela vigente, peso, cubagem e evidência dos adicionais. Preserve a versão da regra aplicada na data do serviço. Diferencie erro de cálculo, falta de evidência e divergência de interpretação contratual. Cada pendência exige uma resposta diferente."
+        ],
+        "sourceIds": [
+          "controle"
         ]
       },
       {
@@ -8736,13 +9446,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Separe a divergência da economia efetiva",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "A conferência deve partir da obrigação contratada e do serviço comprovado. Monte uma amostra por tipo de tarifa e não apenas por valor alto. Uma diferença no peso pode afetar a faixa da tabela; uma diferença documental pode impedir confirmar o adicional. Registre a regra, a evidência e a resposta do fornecedor na mesma linha.",
+          "Uma contestação aceita ainda pode depender de crédito futuro. Mantenha três valores separados: divergência identificada, ajuste aprovado e dinheiro recuperado ou compensado. Se o pagamento ficou suspenso, acompanhe o prazo da decisão e o risco para o fornecimento. Isso evita apresentar um valor em investigação como resultado financeiro concluído."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Documento e versão da tabela conferidos",
+          "Adicional ligado a uma ocorrência comprovável",
+          "Resposta e crédito com responsável",
+          "Reincidência analisada na origem"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -8763,14 +9484,14 @@
     "description": "O veículo concluiu o serviço, mas o faturamento não reconheceu a entrega. Sem uma fila própria, essas pendências ficam espalhadas em mensagens e relatórios.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "O veículo concluiu o serviço, mas o faturamento não reconheceu a entrega. Sem uma fila própria, essas pendências ficam espalhadas em mensagens e relatórios. A empresa paga a execução e demora a transformar o trabalho em título a receber.",
     "takeaway": "Organize a lista por idade, valor e prazo de cobrança.",
     "sources": [
       {
-        "id": "metodo",
-        "name": "BDC: planejamento de fluxo de caixa",
-        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+        "id": "controle",
+        "name": "The Open University: atividades de controle e registros",
+        "url": "https://www.open.edu/openlearn/money-business/corporate-fraud-and-criminal-behaviour/content-section-11"
       }
     ],
     "sections": [
@@ -8779,6 +9500,9 @@
         "title": "O que precisa ficar definido",
         "paragraphs": [
           "Reconcilie serviços concluídos com documentos emitidos. Classifique os motivos: comprovante, aceite, cadastro, tabela ou divergência operacional. Uma entrega sem fatura não é automaticamente receita perdida, mas exige uma condição de resolução e um responsável identificado."
+        ],
+        "sourceIds": [
+          "controle"
         ]
       },
       {
@@ -8796,13 +9520,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Reconcilie a fila de pendências entre dois fechamentos",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "Comece pelo saldo anterior, acrescente serviços que se tornaram elegíveis para faturamento e desconte os documentos efetivamente emitidos. Cancelamentos e correções precisam de motivo próprio. Essa reconciliação mostra se a fila cresceu por volume novo ou porque a equipe não conseguiu resolver os casos antigos.",
+          "Priorize a condição que destrava cada serviço. Um comprovante ausente exige uma ação diferente de um preço não aceito pelo cliente. Quando a pendência é resolvida, confira envio, aceite e vencimento do título. Preserve a ligação entre execução e cobrança para impedir faturamento em duplicidade ou baixa de uma pendência que apenas mudou de área."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Saldo inicial e entradas identificados",
+          "Motivo e próximo passo por serviço",
+          "Documento emitido e enviado confirmados",
+          "Prazo de recebimento atualizado"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -8823,14 +9558,14 @@
     "description": "O fornecedor envia a mesma cobrança por dois canais e a equipe registra duas obrigações.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "O fornecedor envia a mesma cobrança por dois canais e a equipe registra duas obrigações. Quando os pagamentos são processados em lotes diferentes, o erro pode passar pela aprovação. A prevenção depende de identidade consistente e conferência de exceções.",
     "takeaway": "Inclua registros cancelados e pagamentos já realizados na pesquisa.",
     "sources": [
       {
-        "id": "metodo",
-        "name": "BDC: planejamento de fluxo de caixa",
-        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+        "id": "controle",
+        "name": "The Open University: atividades de controle e registros",
+        "url": "https://www.open.edu/openlearn/money-business/corporate-fraud-and-criminal-behaviour/content-section-11"
       }
     ],
     "sections": [
@@ -8839,6 +9574,9 @@
         "title": "O que precisa ficar definido",
         "paragraphs": [
           "Defina campos de comparação: fornecedor, documento, série quando pertinente, valor e vencimento. Nem toda coincidência representa duplicidade; parcelas legítimas podem ter valores iguais. A regra deve sinalizar investigação e preservar a possibilidade de justificar uma transação válida."
+        ],
+        "sourceIds": [
+          "controle"
         ]
       },
       {
@@ -8856,13 +9594,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Trate exceções sem apagar a identidade do documento",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "A comparação deve normalizar diferenças previsíveis, como espaços e zeros, sem eliminar partes que distinguem documentos legítimos. Use fornecedor e identificação documental em conjunto. Um título dividido em parcelas precisa conservar a referência ao documento original e um identificador próprio para cada vencimento.",
+          "Revise como cobranças entram por e-mail, integração e lançamento manual. Se os canais não compartilham uma referência, a duplicidade pode nascer antes da aprovação. Uma suspeita deve bloquear apenas o necessário para investigar, com autorização e histórico. Depois de confirmar a causa, teste a regra com parcelas e cobranças recorrentes para não transformar o controle em fonte de atrasos."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Canais de entrada mapeados",
+          "Documento original vinculado às parcelas",
+          "Suspeita diferenciada de duplicidade confirmada",
+          "Revisão independente antes da liberação"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -8883,7 +9632,7 @@
     "description": "Um valor fixo na conta pode parecer uma reserva suficiente até a semana em que folha, combustível e terceiros vencem juntos.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "Um valor fixo na conta pode parecer uma reserva suficiente até a semana em que folha, combustível e terceiros vencem juntos. O saldo mínimo deve considerar compromissos, incerteza e acesso efetivo aos recursos, não apenas uma porcentagem do faturamento.",
     "takeaway": "Teste cenários e estabeleça gatilhos para antecipar decisão.",
     "sources": [
@@ -8916,13 +9665,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Defina uma reserva utilizável e uma regra de acionamento",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "A reserva deve cobrir o intervalo em que os pagamentos não podem esperar e os recebimentos ainda são incertos. Registre quais compromissos são indispensáveis e quais permitem negociação. Se a conta tem saldo vinculado ou aplicação com prazo de resgate, mostre a disponibilidade na data necessária, sem somar recursos indisponíveis como dinheiro livre.",
+          "Compare um cenário de rotina com atraso de um recebimento relevante. O objetivo não é prever exatamente o futuro, mas identificar uma resposta antes da falta. Defina quem decide negociar vencimentos ou usar crédito e qual custo será avaliado. Uma reserva excessiva também tem custo de oportunidade; o valor precisa ser revisto conforme a distribuição dos compromissos muda."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Saldo livre separado de valores vinculados",
+          "Datas diárias nas semanas críticas",
+          "Cenário de atraso explicitado",
+          "Gatilho e autoridade de decisão definidos"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -8943,14 +9703,14 @@
     "description": "Uma lista total de contas a pagar não revela o que já venceu, o que está contestado e o que pode ser negociado.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "Uma lista total de contas a pagar não revela o que já venceu, o que está contestado e o que pode ser negociado. A leitura por idade organiza o problema e permite priorizar conversas antes de comprometer o abastecimento da operação.",
     "takeaway": "Combine idade, criticidade e condição negociada na priorização.",
     "sources": [
       {
-        "id": "metodo",
-        "name": "BDC: planejamento de fluxo de caixa",
-        "url": "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/making-projection-coming-year"
+        "id": "controle",
+        "name": "The Open University: atividades de controle e registros",
+        "url": "https://www.open.edu/openlearn/money-business/corporate-fraud-and-criminal-behaviour/content-section-11"
       }
     ],
     "sections": [
@@ -8959,6 +9719,9 @@
         "title": "O que precisa ficar definido",
         "paragraphs": [
           "Use data de vencimento, valor atualizado e situação da obrigação. Não altere a data original para esconder atraso. Renegociações devem preservar o histórico e apresentar a nova condição em separado, com responsável e documento de suporte."
+        ],
+        "sourceIds": [
+          "controle"
         ]
       },
       {
@@ -8976,13 +9739,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Faça o relatório explicar a obrigação que continua aberta",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "Um aging deve permitir voltar do grupo de idade ao documento. Registre saldo remanescente quando houver pagamento parcial e mantenha o vencimento original disponível. Se a obrigação foi renegociada, identifique o acordo e os novos títulos, evitando somar a dívida original e sua substituição como compromissos diferentes.",
+          "A ordem de pagamento exige avaliação além da idade. Combine continuidade do serviço, custo da condição e acordo confirmado, sem atribuir automaticamente prioridade a quem cobra mais. Contestações devem ter prazo e responsável. Ao concluir uma negociação, atualize a projeção e confira a liquidação no banco para que o relatório não continue mostrando uma obrigação já resolvida."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Pagamentos parciais refletidos no saldo",
+          "Renegociação sem dupla contagem",
+          "Contestações com prazo de solução",
+          "Projeção e banco conciliados"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9043,6 +9817,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9103,6 +9884,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9163,6 +9951,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9223,6 +10018,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9283,6 +10085,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9343,6 +10152,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9403,6 +10219,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9463,6 +10286,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9523,6 +10353,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9583,6 +10420,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9643,6 +10487,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9703,6 +10554,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9763,6 +10621,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9823,6 +10688,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -9883,6 +10755,13 @@
         ],
         "sourceIds": [
           "metodo"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9903,7 +10782,7 @@
     "description": "O cliente utiliza menos viagens do que previa, mas os veículos continuam exclusivos. A contribuição do contrato depende da reserva, do volume e das condições comerciais.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "O cliente utiliza menos viagens do que previa, mas os veículos continuam exclusivos. A contribuição do contrato depende da reserva, do volume e das condições comerciais. O acompanhamento deve separar demanda menor de falha de disponibilidade.",
     "takeaway": "Compare o realizado com as premissas comerciais e negocie mudanças de escopo quando necessário.",
     "sources": [
@@ -9936,13 +10815,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Diferencie disponibilidade prometida de produtividade realizada",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "O recurso dedicado pode permanecer pronto e sem solicitação do cliente. Esse tempo não deve ser confundido com indisponibilidade por manutenção ou falta de equipe. Separe os motivos com uma regra acordada e preserve a evidência de quando o recurso poderia atender. A discussão comercial precisa refletir a reserva que foi efetivamente assumida.",
+          "Para revisar o contrato, compare redução de dedicação, compartilhamento autorizado e manutenção da estrutura. Cada alternativa muda prazo, flexibilidade e custo. Um recurso transferido para outra operação deixa de estar disponível no mesmo horário; por isso, não conte a mesma capacidade em dois contratos. Registre a condição necessária e o prazo de adaptação antes de projetar economia."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Reserva contratual identificada",
+          "Ociosidade e indisponibilidade separadas",
+          "Compartilhamento sem dupla contagem",
+          "Cenários com impacto no serviço"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -9963,7 +10853,7 @@
     "description": "Um contrato rentável em regime estável pode consumir caixa durante a implantação. Treinamento, baixa utilização e ajustes acontecem antes da receita prevista.",
     "category": "Gestão financeira",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "Um contrato rentável em regime estável pode consumir caixa durante a implantação. Treinamento, baixa utilização e ajustes acontecem antes da receita prevista. O orçamento precisa representar essa curva, em vez de começar pelo desempenho final.",
     "takeaway": "Defina marcos de aceite e critérios para ampliar volume.",
     "sources": [
@@ -9996,13 +10886,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Use marcos de entrada ligados à capacidade demonstrada",
         "paragraphs": [
-          "O BDC trata projeções e confronto com o realizado como instrumentos de gestão."
+          "Divida a implantação em etapas que possam ser aceitas: cadastro validado, primeira operação conciliada, tratamento de exceções e capacidade sustentada. A passagem para o próximo volume deve depender de evidências e de quem autoriza, não apenas de uma data no cronograma. Um atraso precisa atualizar recursos, recebimentos e compromissos futuros.",
+          "Registre o que deve desaparecer após a estabilização, como apoio temporário e retrabalho de entrada. Compare a produtividade com o perfil efetivo dos pedidos. Se a composição mudou, a curva aprovada pode não ser mais válida. A decisão de ampliar deve considerar serviço, aprendizado e caixa, sem presumir que crescer resolve automaticamente o custo por unidade."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Critério de aceite por fase",
+          "Responsável por cada premissa",
+          "Custos temporários com encerramento previsto",
+          "Fluxo de caixa revisto por marco"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/gestao-de-caixa",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Gestão de caixa para transportadoras"
+          }
         ]
       }
     ],
@@ -10023,7 +10924,7 @@
     "description": "O próximo turno recebe uma fila, mas não sabe quais pedidos foram bloqueados nem quem autorizou a exceção.",
     "category": "Operação e execução",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "O próximo turno recebe uma fila, mas não sabe quais pedidos foram bloqueados nem quem autorizou a exceção. A continuidade depende de informação sobre condição, prioridade e próxima ação. Um resumo de produção não substitui essa passagem.",
     "takeaway": "Reserve um momento de conferência das pendências críticas e mantenha um histórico acessível.",
     "sources": [
@@ -10056,13 +10957,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Transfira o estado do pedido e a decisão que falta",
         "paragraphs": [
-          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+          "O registro deve permitir reconhecer o objeto, o estágio, a restrição e o próximo compromisso. Uma lista de mensagens sem ordem não oferece essa visão. Defina quais pendências exigem confirmação conjunta e quais podem seguir pelo sistema. O turno de entrada precisa saber a quem recorrer quando uma informação não corresponde à condição física.",
+          "Faça uma reconciliação simples das exceções abertas: resolvidas, transferidas e novas. Não reinicie o prazo de uma pendência apenas porque mudou o turno responsável. Se houve uma orientação excepcional, preserve quem autorizou e até quando vale. Use ocorrências de duplicidade, pedido esquecido e movimentação sem confirmação para ajustar o conteúdo do registro."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Estado e identificação preservados",
+          "Próxima ação e autoridade conhecidas",
+          "Prazo original mantido",
+          "Exceção autorizada com validade"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -10083,7 +10995,7 @@
     "description": "O comercial e a operação apresentam pontualidades diferentes usando a mesma base de pedidos. A divergência pode estar no corte, no denominador ou na data utilizada.",
     "category": "Operação e execução",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "O comercial e a operação apresentam pontualidades diferentes usando a mesma base de pedidos. A divergência pode estar no corte, no denominador ou na data utilizada. Antes de discutir desempenho, é necessário definir o cálculo de forma reproduzível.",
     "takeaway": "Mantenha versão e responsável pela definição.",
     "sources": [
@@ -10116,13 +11028,24 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Valide a fórmula com pedidos que desafiam a regra",
         "paragraphs": [
-          "A ASCM apresenta a gestão da cadeia como coordenação de processos e recursos."
+          "Escolha casos de teste: pedido parcial, cancelado, entregue após o prazo, concluído sem documento e ainda aberto. Calcule manualmente o resultado esperado e confira se o painel produz a mesma resposta. Esse teste revela ambiguidades que não aparecem em pedidos simples e impede automatizar interpretações diferentes entre as áreas.",
+          "Defina também o momento de fechamento e o tratamento de informação tardia. Se uma entrega de ontem só foi confirmada hoje, o relatório pode ser reapresentado ou registrar a correção em uma versão posterior, conforme a regra. O importante é mostrar a mudança e permitir reconstruir o indicador. Metas e limites estatísticos não devem ser confundidos: representam conceitos diferentes."
         ],
-        "sourceIds": [
-          "metodo"
+        "bullets": [
+          "Casos de teste documentados",
+          "Denominador e exclusões explícitos",
+          "Tratamento de eventos tardios",
+          "Versão da definição ligada ao painel"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],
@@ -10143,14 +11066,14 @@
     "description": "A equipe lembra dos problemas mais recentes e conclui que eles são os mais frequentes. Uma coleta estruturada permite observar o processo com menos dependência da memória.",
     "category": "Operação e execução",
     "publishedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "intro": "A equipe lembra dos problemas mais recentes e conclui que eles são os mais frequentes. Uma coleta estruturada permite observar o processo com menos dependência da memória. A folha de verificação deve ser simples o suficiente para funcionar durante o trabalho.",
     "takeaway": "Teste o formulário em um período curto, confira dúvidas e revise os campos.",
     "sources": [
       {
-        "id": "metodo",
-        "name": "ASQ: ferramentas de qualidade",
-        "url": "https://asq.org/quality-resources/quality-tools"
+        "id": "coleta",
+        "name": "ASQ: Check Sheet",
+        "url": "https://asq.org/quality-resources/check-sheet"
       }
     ],
     "sections": [
@@ -10176,13 +11099,27 @@
         ]
       },
       {
-        "id": "referencia-metodo",
-        "title": "Referência e aplicação gerencial",
+        "id": "criterios-na-pratica",
+        "title": "Teste a concordância da equipe antes de analisar a frequência",
         "paragraphs": [
-          "A ASQ inclui a folha de verificação entre as ferramentas de coleta e análise."
+          "Peça a duas pessoas que classifiquem um pequeno conjunto de casos conhecidos, usando as mesmas instruções. Investigue onde discordam e ajuste as definições. Não é necessário tornar a coleta complexa: o objetivo é garantir que um mesmo evento receba uma classificação comparável, independentemente de quem o observou.",
+          "Mantenha uma categoria para casos não identificados e acompanhe sua participação. Não distribua essas ocorrências pelas categorias conhecidas sem evidência. Separe formulário de coleta de checklist de execução: um registra o que aconteceu; o outro confirma se uma etapa foi cumprida. A escolha depende da pergunta que a equipe precisa responder."
+        ],
+        "bullets": [
+          "Evento e unidade de contagem definidos",
+          "Categorias testadas com a equipe",
+          "Casos desconhecidos preservados",
+          "Coleta ligada a uma decisão concreta"
         ],
         "sourceIds": [
-          "metodo"
+          "coleta"
+        ],
+        "links": [
+          {
+            "href": "/blog/temas/operacao-logistica",
+            "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
+            "label": "Operação logística e nível de serviço"
+          }
         ]
       }
     ],

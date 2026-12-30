@@ -61,6 +61,7 @@ export default async function ArticlePage({ params }: Props) {
                   <h2 id={section.id + '-titulo'} className="text-[clamp(1.5rem,2.5vw,2rem)] font-semibold leading-tight tracking-tight">{section.title}</h2>
                   {section.paragraphs?.map((paragraph) => <p key={paragraph} className="mt-5 text-[1.0625rem] leading-[1.85] text-content/80">{paragraph}</p>)}
                   {section.formula ? <p className="mt-6 border-y border-line/20 py-5 text-lg font-semibold leading-relaxed">{section.formula}</p> : null}
+                  {section.links?.map(link => <p key={link.href} className="mt-5 leading-relaxed text-content/80">{link.context} <Link href={link.href} className="font-semibold underline underline-offset-4">{link.label}</Link>.</p>)}
                   {section.bullets ? <ul className="mt-5 list-disc space-y-3 pl-5 text-[1.0625rem] leading-relaxed text-content/80">{section.bullets.map((item) => <li key={item}>{item}</li>)}</ul> : null}
                   {section.table ? (
                     <div className="mt-7 overflow-x-auto border border-line/20" role="region" aria-label={'Tabela: ' + section.title} tabIndex={0}>

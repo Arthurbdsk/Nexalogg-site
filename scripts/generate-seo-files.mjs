@@ -30,6 +30,7 @@ const solutionSlugs = [
 ].map((match) => match[1]);
 
 const posts = JSON.parse(readFileSync(resolve(root, 'src/data/blog.json'), 'utf8'));
+const topics = JSON.parse(readFileSync(resolve(root, 'src/data/blog-topics.json'), 'utf8'));
 const slugs = new Set(posts.map((post) => post.slug));
 if (slugs.size !== posts.length || posts.some((post) =>
   !/^[a-z0-9-]+$/.test(post.slug) || !/^\d{4}-\d{2}-\d{2}$/.test(post.updatedAt) ||
@@ -59,6 +60,7 @@ const routes = [
     changefreq: 'monthly',
     lastmod: post.updatedAt,
   })),
+  ...topics.map(topic => ({path:'/blog/temas/'+topic.slug,priority:'0.8',changefreq:'monthly'})),
   ...solutionSlugs.map((slug) => ({
     path: `/solucoes/${slug}`,
     priority: '0.7',

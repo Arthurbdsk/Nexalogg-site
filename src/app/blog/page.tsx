@@ -3,6 +3,7 @@ import { FinalCta } from '@/components/sections/FinalCta';
 import { JsonLd } from '@/components/ui/JsonLd';
 import { InterviewFeature } from '@/components/blog/InterviewFeature';
 import { BlogList } from '@/components/blog/BlogList';
+import { TopicLinks } from '@/components/blog/TopicLinks';
 import { breadcrumbSchema, graph, webPageSchema } from '@/lib/jsonld';
 import { buildMetadata } from '@/lib/seo';
 import { blogPosts, postPath, readingMinutes } from '@/lib/blog';
@@ -35,6 +36,7 @@ export default function BlogPage() {
       ])} />
       <main id="conteudo" tabIndex={-1} lang="pt-BR">
         <PageHeader title="Gestão financeira e operação para transportadoras." lead={<p>Caixa, margem e operação na mesma conversa. Análises práticas para quem precisa decidir e executar em Transporte e Logística.</p>} crumbs={crumbs} />
+        <TopicLinks />
         <InterviewFeature />
         <BlogList posts={blogPosts.toReversed().map(({ slug, title, description, category, publishedAt, ...post }) => ({
           slug, title, description, category, publishedAt,
