@@ -24,6 +24,14 @@ Filtros com página inexistente agora retornam HTTP404 real. O schema Collection
 
 ## Validação
 
+## Medição após publicação
+
+Home: https://pagespeed.web.dev/analysis/https-www-nexallog-com-br/3g2bnthcf6vvasyjkh6xc2?form_factor=mobile
+
+Blog: https://pagespeed.web.dev/analysis/https-www-nexallog-com-br-blog/6ytg8wz1uqdffa1j7drh9v?form_factor=mobile
+
+Em30/12/2026,04:09BRT, ambos marcaram100 em desempenho móvel, LCP1,1s, TBT0ms e CLS0. Home: acessibilidade100, SEO100, Speed Index2,2s. Blog: acessibilidade97, SEO100, Speed Index2,0s. O blog apontou contraste da trilha de navegação (text-content/45); corrigido para75% após esse relatório. Os números são de duas execuções de laboratório, sem garantia de causalidade ou de valores iguais em visitas futuras. CrUX continua sem dados no relatório.
+
 Build, tipos, traduções e verificações de conteúdo, canonical, paginação, schema, 404, sitemap, RSS e imagens sociais. Os testes de navegação abrangem140 páginas e912 destinos internos. Conferência em viewport390x844: home e segunda página do blog sem transbordamento horizontal; título e navegação presentes.
 
 Uma medição isolada de laboratório varia com rede, servidor e execução. O impacto em usuários reais precisa ser acompanhado quando houver amostra. Nenhum resultado de SEO ou conversão foi atribuído automaticamente a essas alterações. IndexNow não foi adicionado.

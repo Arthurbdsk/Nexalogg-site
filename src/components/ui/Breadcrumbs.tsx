@@ -15,7 +15,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
   const t = useCopy();
   return (
     <nav aria-label={t('Trilha de navegação')}>
-      <ol className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-content/45">
+      <ol className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-content/75">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
           return (
