@@ -2,6 +2,7 @@
 
 import { siteConfig } from './site';
 import { aiReferralPayload } from './ai-referrals';
+import { getAnalyticsConsent } from './analytics-consent';
 
 /**
  * Eventos de conversão previstos para o site. Os nomes são estáveis e podem ser
@@ -16,6 +17,7 @@ export type AnalyticsEvent =
   | 'cta_solucoes_click'
   | 'recurso_metodologia_click'
   | 'whatsapp_click'
+  | 'whatsapp_open'
   | 'telefone_click'
   | 'email_click'
   | 'form_start'
@@ -41,7 +43,7 @@ const analyticsEnabled = () =>
  * o que mantém o site funcional antes da configuração de analytics.
  */
 export function track(event: AnalyticsEvent, payload: EventPayload = {}) {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || getAnalyticsConsent() !== 'granted') return;
   // No cookies or browser storage. Referrer may be absent or intentionally reduced.
   const enrichedPayload = { ...payload, ...aiReferralPayload(document.referrer) };
   const data = { event, ...enrichedPayload };

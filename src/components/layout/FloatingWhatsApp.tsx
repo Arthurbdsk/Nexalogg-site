@@ -35,7 +35,7 @@ export function FloatingWhatsApp() {
           type="button"
           onClick={() => {
             setOpen(true);
-            track('whatsapp_click', { local: 'floating_button' });
+            track('whatsapp_open', { local: 'floating_button' });
           }}
           aria-label={t('Iniciar conversa pelo WhatsApp')}
           aria-expanded="false"

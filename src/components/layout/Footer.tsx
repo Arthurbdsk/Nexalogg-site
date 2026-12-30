@@ -2,6 +2,7 @@ import { useCopy } from '@/i18n/useCopy';
 import Link from 'next/link';
 import { ContactChannels } from '@/components/ui/ContactChannels';
 import { FooterWordmark } from '@/components/layout/FooterWordmark';
+import { CookiePreferencesButton } from '@/components/layout/Analytics';
 import { Logo } from '@/components/ui/Logo';
 import { footerNav } from '@/data/navigation';
 import { siteConfig } from '@/lib/site';
@@ -67,6 +68,7 @@ export function Footer() {
             {t(siteConfig.legal.cnpj ? `. CNPJ ${siteConfig.legal.cnpj}` : '')}
           </p>
           <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <li><CookiePreferencesButton /></li>
             <li>
               <Link
                 href="/politica-de-privacidade"

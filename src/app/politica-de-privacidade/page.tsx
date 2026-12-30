@@ -193,6 +193,7 @@ const sections: LegalSection[] = [
     title: 'Cookies e medição de uso',
     content: (
       <>
+        <p><Copy>{'A medição pelo Google Analytics só é ativada após sua autorização. Ela registra páginas visitadas e interações, como cliques de contato e uso de ferramentas. Os campos de nome e empresa não são enviados ao Analytics. Você pode alterar sua escolha em Preferências de cookies, no rodapé.'}</Copy></p>
         <p>
           <Copy>
             {
