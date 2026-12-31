@@ -198,7 +198,7 @@
     "category": "Custos e margem",
     "calculator": "cost-per-km",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-30",
     "intro": "O custo por km perde utilidade quando o gestor divide apenas combustível e pedágio pelos quilômetros carregados. A frota também custa quando está parada, retorna vazia ou espera no cliente. O indicador precisa representar a estrutura que a empresa realmente mantém para executar o serviço.",
     "takeaway": "Use a mesma base de custos e quilômetros em toda comparação. Retorno vazio e tempo de espera precisam aparecer na conta da viagem.",
     "sources": [
@@ -281,6 +281,59 @@
             "href": "/blog/temas/custos-e-precificacao",
             "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
             "label": "Custos e precificação no transporte"
+          }
+        ]
+      },
+      {
+        "id": "quanto-cobrar",
+        "title": "Quanto uma transportadora deve cobrar por quilômetro?",
+        "paragraphs": [
+          "Não existe um valor por quilômetro que sirva para todas as transportadoras. O preço precisa cobrir o percurso completo, os recursos consumidos, as despesas e tributos do escopo e a contribuição pretendida, considerando também as condições do serviço. O custo por km é uma base de cálculo, não uma tabela universal de venda.",
+          "Exemplo gerencial ilustrativo: um percurso completo de 1.000 km custa R$ 4.000, sem duplicar despesas. Se encargos proporcionais à receita representam 10% e a contribuição desejada corresponde a 20% da receita, o preço calculado é R$ 4.000 ÷ (1 − 0,10 − 0,20) = R$ 5.714,29. Isso equivale a R$ 5,71 por km do percurso completo, antes de itens excluídos da hipótese.",
+          "Se apenas 700 km forem comercializados, o mesmo valor total equivale a R$ 8,16 por km faturado. Mudar o denominador não elimina o custo do retorno. Declare se a tarifa se refere ao percurso inteiro ou somente ao trecho vendido. A conta não substitui a verificação das regras e condições aplicáveis ao contrato."
+        ]
+      },
+      {
+        "id": "sensibilidade-km",
+        "title": "Como a quilometragem mensal muda o custo unitário",
+        "table": {
+          "headers": [
+            "Cenário ilustrativo",
+            "8.000 km/mês",
+            "10.000 km/mês"
+          ],
+          "rows": [
+            [
+              "Custo fixo mensal",
+              "R$ 20.000",
+              "R$ 20.000"
+            ],
+            [
+              "Custo variável por km",
+              "R$ 2,00",
+              "R$ 2,00"
+            ],
+            [
+              "Custo total do escopo",
+              "R$ 36.000",
+              "R$ 40.000"
+            ],
+            [
+              "Custo médio por km",
+              "R$ 4,50",
+              "R$ 4,00"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "O custo total aumenta com a execução, mas o custo médio cai porque a mesma estrutura fixa é distribuída por mais quilômetros. Isso só vale dentro da capacidade assumida. Horas extras, novos veículos ou outra equipe podem criar um degrau de custo.",
+          "Rodar mais sem receita suficiente não garante melhora do resultado. Antes de buscar utilização, compare a contribuição das viagens adicionais e os limites de segurança, manutenção e atendimento."
+        ],
+        "links": [
+          {
+            "href": "/blog/frete-vazio-ociosidade-frota",
+            "label": "quilômetros vazios e ociosidade da frota",
+            "context": "Para localizar capacidade improdutiva, acompanhe os"
           }
         ]
       }
@@ -733,6 +786,68 @@
             "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
             "label": "Operação logística e nível de serviço"
           }
+        ]
+      },
+      {
+        "id": "exemplo-leitura",
+        "title": "Como interpretar os indicadores financeiros de uma transportadora juntos",
+        "paragraphs": [
+          "Exemplo ilustrativo: a receita líquida mensal sobe de R$ 400 mil para R$ 440 mil, mas os custos variáveis passam de R$ 280 mil para R$ 330 mil. A margem de contribuição cai de R$ 120 mil para R$ 110 mil. Em percentual, recua de 30% para 25%. A receita cresceu 10%, enquanto a contribuição diminuiu.",
+          "Se a estrutura fixa permanece em R$ 100 mil, o saldo após os grupos definidos cai de R$ 20 mil para R$ 10 mil. Antes de concluir que faltam vendas, abra a composição por cliente, rota e serviço. Descontos, retornos vazios ou maior contratação de terceiros podem explicar o movimento; os números agregados não provam a causa."
+        ],
+        "formula": "Margem de contribuição (%) = (receita líquida − custos e despesas variáveis definidos) ÷ receita líquida × 100",
+        "links": [
+          {
+            "href": "/blog/dre-e-fluxo-de-caixa-transportadora",
+            "label": "diferença entre DRE e fluxo de caixa",
+            "context": "Para verificar se o resultado também se converte em recebimento, entenda a"
+          }
+        ]
+      },
+      {
+        "id": "cadencia-painel",
+        "title": "Quais KPIs olhar diariamente, semanalmente e no fechamento",
+        "table": {
+          "headers": [
+            "Cadência sugerida",
+            "Leitura",
+            "Decisão esperada"
+          ],
+          "rows": [
+            [
+              "Diária",
+              "Entregas em risco, veículos indisponíveis e vencimentos próximos",
+              "Tratar exceções antes de perder prazo"
+            ],
+            [
+              "Semanal",
+              "Km vazios, ocorrências, faturamento pendente e projeção de caixa",
+              "Priorizar causas recorrentes e ajustar recursos"
+            ],
+            [
+              "Mensal",
+              "Margem por contrato, custo de servir e resultado consolidado",
+              "Rever escopo, capacidade e condições comerciais"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "A frequência deve acompanhar o tempo disponível para agir. Não espere o fechamento mensal para descobrir um vencimento sem cobertura. Também não cobre uma margem final diária se documentos e custos só ficam completos no fechamento. Sinalize o que é provisório e o que já foi conciliado.",
+          "Comece com poucos indicadores confiáveis. Um painel inicial pode reunir pontualidade, custo por km, quilômetros vazios, contribuição por contrato, serviços não faturados e previsão de caixa. Acrescente indicadores quando existir uma decisão clara associada ao novo número."
+        ]
+      },
+      {
+        "id": "erros-comparacao",
+        "title": "Erros que fazem os KPIs melhorarem sem a operação melhorar",
+        "bullets": [
+          "Comparar pontualidade antes e depois de alterar a promessa de entrega sem registrar a mudança.",
+          "Medir ocupação em peso em um mês e em volume no seguinte.",
+          "Excluir viagens vazias do denominador do custo por km.",
+          "Divulgar margem antes de apropriar despesas conhecidas do período.",
+          "Comparar carteira nova com carteira antiga sem considerar a mudança de composição."
+        ],
+        "paragraphs": [
+          "Mantenha histórico da fórmula e das exclusões. Quando mudar o método, recalcule uma base comparável ou sinalize a quebra da série. Uma média geral também pode melhorar apenas porque cresceu a participação de uma rota mais simples."
         ]
       }
     ],
@@ -1354,6 +1469,69 @@
             "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
             "label": "Custos e precificação no transporte"
           }
+        ]
+      },
+      {
+        "id": "coleta-pratica",
+        "title": "Como levantar o custo de servir sem um projeto complexo",
+        "paragraphs": [
+          "Escolha um contrato e um mês fechado. Reúna receita líquida, viagens, entregas, ocorrências, horas dedicadas e despesas identificáveis. Cruze os totais com os registros financeiros antes de distribuir valores compartilhados. O objetivo inicial é explicar um contrato, não construir um rateio para toda a empresa em uma única reunião.",
+          "Registre por uma semana as tarefas administrativas que se repetem: agendamento, conferência de documentos, tratamento de divergências e cobrança. Identifique atividade, cliente, quantidade e tempo utilizado. Se extrapolar a amostra para o mês, declare essa estimativa e valide se a semana representa o volume e a complexidade habituais."
+        ],
+        "table": {
+          "headers": [
+            "Atividade",
+            "Direcionador possível",
+            "Evidência a conferir"
+          ],
+          "rows": [
+            [
+              "Agendamento",
+              "Quantidade e tempo por solicitação",
+              "Agenda e registros do atendimento"
+            ],
+            [
+              "Divergência de cobrança",
+              "Ocorrências e horas de tratamento",
+              "Contestação e conclusão"
+            ],
+            [
+              "Reentrega",
+              "Viagens adicionais e recursos consumidos",
+              "Ocorrência e ordem de serviço"
+            ],
+            [
+              "Estrutura dedicada",
+              "Horas ou capacidade reservada",
+              "Escala e compromisso contratual"
+            ]
+          ]
+        },
+        "sourceIds": [
+          "cima"
+        ]
+      },
+      {
+        "id": "comparar-clientes",
+        "title": "Por que dois clientes com a mesma receita deixam resultados diferentes",
+        "paragraphs": [
+          "Exemplo ilustrativo: dois contratos faturam R$ 100 mil líquidos e consomem R$ 80 mil de transporte e recursos dedicados, sem sobreposição com o suporte. O cliente A exige R$ 5 mil adicionais de atendimento; o B exige R$ 15 mil. O resultado após esses grupos é R$ 15 mil para A e R$ 5 mil para B. A diferença está no trabalho consumido, não no faturamento.",
+          "Esse resultado ainda não é necessariamente lucro líquido: tributos, despesas financeiras e outros itens fora do escopo precisam de tratamento próprio. Também não é correto encerrar um contrato supondo que todo custo atribuído desapareça. Identifique quais desembolsos são evitáveis e em quanto tempo."
+        ],
+        "links": [
+          {
+            "href": "/blog/margem-por-cliente-rota-frete",
+            "label": "margem por cliente e rota",
+            "context": "Para distinguir os níveis de resultado, confira a análise de"
+          }
+        ]
+      },
+      {
+        "id": "revisar-contrato",
+        "title": "O que mudar primeiro quando o custo de servir está alto",
+        "paragraphs": [
+          "Separe exigência comercial de falha interna. Se o contrato exige conferência adicional, avalie escopo, frequência e remuneração. Se o retrabalho nasce de cadastro incorreto ou documentação incompleta, corrija a origem antes de tentar repassar o custo ao cliente.",
+          "Defina uma alteração concreta, como consolidar agendamentos ou eliminar uma conferência duplicada. Acompanhe horas, ocorrências, custo e prazo com volume comparável. A redução só se sustenta se não provocar avarias, atrasos ou trabalho escondido em outra equipe."
         ]
       }
     ],
@@ -3703,6 +3881,56 @@
             "href": "/blog/temas/custos-e-precificacao",
             "context": "Para seguir uma sequência de leitura sobre este assunto, explore",
             "label": "Custos e precificação no transporte"
+          }
+        ]
+      },
+      {
+        "id": "quadro-volumes",
+        "title": "Comparação numérica em três níveis de demanda",
+        "table": {
+          "headers": [
+            "Volume mensal ilustrativo",
+            "Própria: R$ 30 mil + R$ 2/unidade",
+            "Terceirizada: R$ 5/unidade"
+          ],
+          "rows": [
+            [
+              "6.000 unidades",
+              "R$ 42.000",
+              "R$ 30.000"
+            ],
+            [
+              "10.000 unidades",
+              "R$ 50.000",
+              "R$ 50.000"
+            ],
+            [
+              "14.000 unidades",
+              "R$ 58.000",
+              "R$ 70.000"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Os números desenvolvem a hipótese simplificada apresentada acima. A alternativa própria fica mais barata no cenário de 14 mil unidades somente se a estrutura continuar suportando essa execução. O custo terceirizado pressupõe ausência de mínimo e preço constante, condições que precisam ser confirmadas em proposta.",
+          "Acrescente à comparação custos de transição, fiscalização do parceiro, indisponibilidade e nível de serviço. Não some aquisição integral do ativo e depreciação ao mesmo demonstrativo de resultado. O investimento e o financiamento devem ser tratados também em uma análise de caixa separada."
+        ],
+        "sourceIds": [
+          "costs"
+        ]
+      },
+      {
+        "id": "modelo-hibrido",
+        "title": "Quando um modelo híbrido merece ser testado",
+        "paragraphs": [
+          "Uma combinação pode reservar a frota própria para a demanda recorrente e usar terceiros em picos ou regiões específicas. A hipótese deve ser testada contra o histórico de volume, as exigências do serviço e a disponibilidade efetiva de parceiros. Ter capacidade contratável no papel não significa ter veículo no horário necessário.",
+          "Monte o cenário por faixa de demanda e por rota. Identifique quem atende a base, quem absorve a oscilação e quais compromissos permanecem mesmo sem execução. Estabeleça um período de acompanhamento e compare custo total, falhas, prazo e necessidade de caixa."
+        ],
+        "links": [
+          {
+            "href": "/blog/terceiros-agregados-gestao-desempenho",
+            "label": "gestão de desempenho de terceiros e agregados",
+            "context": "Na operação com parceiros, estruture a"
           }
         ]
       }
